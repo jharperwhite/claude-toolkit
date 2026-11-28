@@ -18,6 +18,8 @@ In this skill (read them; they are the user's taste):
 - `references/measurements.md`: type sizes, colours and words per slide measured from the samples.
 - `references/build-notes.md`: python-pptx, rendering and data lessons.
 - `references/user-examples/`: a slide he rebuilt himself (the best evidence of a finished slide) and graphics he rejected.
+- `references/gold-examples/`: 17 finished slides from his first deck that he judged excellent, with `gold-examples.md` on what each does and why it works. Learn the method, never copy a device.
+- `references/review-prompts.md`: ready-made prompts for the design reviewer, the fact-checker and the section contradiction read.
 - `references/deck-profile-template.md`: the template for a new pitch's profile.
 - `kit/deck_kit.py`: shared slide helpers (text measuring, charts, tables, boxes, tags, braces, logos). `kit/render.py`: renders slides to PNG and merges one-slide files, on Windows or macOS.
 
@@ -124,6 +126,21 @@ In each pitch folder:
 - Repeating a device because it worked or was praised once.
 - Empty space left because an element stopped early.
 - Changing little when asked to start over.
+
+## Quality gates (required; do not skip any)
+
+These are what made the best slides of the first deck good. A slide is not shown to the user until it has passed every gate. If time is short, show fewer slides, never weaker ones.
+
+1. **Taste loaded.** `sample-deck-notes.md`, `taste-rules.md`, the deck profile and 2-3 files from `references/gold-examples/` (with `gold-examples.md`) are read this session.
+2. **Samples seen as images.** Render 3-4 relevant sample pages from `references/samples/` to PNG (PyMuPDF, about 150 dpi) and look at them before designing, and again beside the render before showing.
+3. **Evidence first, from all of it.** Before any layout, send reading agents across the whole research base (and the web where useful) for the strongest true, specific facts for this section: management's own words, filings, contracts, scrapes, document crops, the model. Generic facts make generic slides. Say in chat what came from outside the folder.
+4. **Argument written down.** For each slide: the one sentence the judge must believe, the skeptic's three questions, and how the slide ends on the stock (what consensus assumes, what we assume, what the gap is worth). Then 2-3 composition ideas in words; drop any that copy a sample layout or repeat a device from the profile.
+5. **Native and measured.** Real charts and tables. Every text box sized from `kit.text_w` / `kit.line_count_runs`, never shrunk to fit; numbers read live from the model with assertions; every figure on the slide traceable to a line in the script's top comment.
+6. **Render and look, repeatedly.** Render with `kit/render.py` after every change and look at the PNG at full size. Expect 5 to 10 rounds per slide. Fix orphans, overlaps, gaps, empty corners, weak or loud colour.
+7. **Independent review.** Send the design reviewer and the fact-checker from `references/review-prompts.md` (fresh agents, no conclusions given), and the section contradiction read before a section is shown. Fix what they find.
+8. **The bar.** Put the render beside the best sample page of its kind and a gold example. If the honest answer is not "level with or better", rebuild. When two attempts at something clever fail, build the plain, clear version in the samples' vocabulary.
+9. **Honest hand-off.** In chat: placeholders, estimates, anything unverified, what the reviewers raised that was not changed, and the open decisions.
+10. **Learn.** File every correction the same day (taste to `taste-rules.md`, deck facts to the profile), update the profile's device list, and push the toolkit.
 
 ## Working loop
 
