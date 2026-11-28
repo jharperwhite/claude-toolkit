@@ -1,0 +1,5 @@
+{
+  "name": "pitch-deck",
+  "version": "1.0.0",
+  "description": "Stock-pitch slide skill (taste rules, sample decks, deck profiles) plus a python-pptx slide kit and a Windows/macOS renderer."
+}

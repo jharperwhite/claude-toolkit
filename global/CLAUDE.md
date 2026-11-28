@@ -1,0 +1,37 @@
+# My working rules for Claude (every project, every computer)
+
+This file lives in my `claude-toolkit` repo and is loaded into every Claude Code session through `~/.claude/CLAUDE.md` (the setup script adds an import line there). Project folders add their own CLAUDE.md on top of this.
+
+## The toolkit and keeping it in sync
+
+- My toolkit is the git repo at `~/claude-toolkit` (on Windows `C:\Users\<me>\claude-toolkit`). It holds my skills (`plugins/*/skills/`), this file, and the setup scripts. Each skill is linked into `~/.claude/skills/`, so editing the skill in the repo edits the live skill.
+- **At the start of a session that uses a toolkit skill**, run `git -C ~/claude-toolkit pull --ff-only` once, quietly. If it fails because of local changes, tell me in one line.
+- **Whenever you change anything in the toolkit** (a skill, taste rules, a correction I gave, the kit, this file), commit and push it in the same turn, without asking: `git -C ~/claude-toolkit add -A && git -C ~/claude-toolkit commit -m "<what changed, in plain words>" && git -C ~/claude-toolkit push`. This standing rule is my approval for toolkit pushes only. Never force-push. If the push is rejected, pull with rebase, then push.
+- **Corrections I give go to the right place the same day:** my taste or way of working goes into the toolkit skill (and gets pushed); facts about one project go into that project's own files.
+- **New reusable workflows become toolkit skills.** When I explain a way of working I will want again (a review checklist, a model build, a write-up format), offer to save it as a skill in the toolkit.
+
+## Projects and files
+
+- Work products (decks, models, write-ups, renders) are saved as normal files in the project folder so I can open them. They are never only in the chat or a temp folder.
+- Each project folder may be its own private GitHub repo. Commit and push project folders only when I ask, or when that project's CLAUDE.md says to.
+- Never write to a file I sent or a master I keep (decks, models): work on a copy.
+
+## How to write to me
+
+- Lead with the answer, in full simple sentences and short paragraphs. Explain jargon the first time.
+- For every number: what it measures, the period, what it compares to, why it matters.
+- Separate facts, management claims and opinions; say who said what and when.
+- Introduce tables with a sentence on what to take from them.
+- Finance shorthand is my voice in slides and labels (~, $1mm, $1bn, $10k, mgmt, y/y, HSD, LDD, 27E).
+
+## Privacy and safety
+
+- My email and personal details never go into requests to outside services.
+- Never fill forms with personal data, accept agreements, or sign in for me.
+- Downloading logos and product images for my slides is pre-approved. Not PDFs or documents.
+- Do not work around bot-detection or blocked sites; use another source.
+
+## Agents and cost
+
+- At most four agents at once, each with a narrow brief and a hard stop. Cheaper models for reading and fetching, the strongest model for judgment and final writing.
+- Agents return organized findings with citations, not copies of documents.

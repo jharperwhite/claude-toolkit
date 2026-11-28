@@ -1,0 +1,412 @@
+# Taste rules for every pitch deck
+
+These rules come from the user's corrections over many rounds on earlier pitches (a bank deck, then a short on Illumina, "ILMN"). They apply to any stock-pitch deck he builds with Claude, on any company. Deck-specific facts (palette, page size, numbers, slide names) live in each deck's own profile notes, not here.
+
+How to read this file:
+- **[user]** means he said it or showed it himself (his words are in quotation marks). **[review]** means a reviewer agent found it while checking slides before he saw them. A [review] lesson is a good habit; a [user] rule is a hard requirement.
+- "(replaces an earlier rule)" marks a rule that overrode an older one. Only the newer rule is kept.
+- "(ILMN example)" marks an example kept from the Illumina deck because it is the clearest illustration. The rule itself is general.
+- "The sample decks" means the reference decks he chose for a pitch. On ILMN these were CLBT, SPHR and BLBD; he may choose others. Read every rule that names CLBT, SPHR or BLBD as "the sample decks for this pitch" unless he says otherwise.
+- When a new correction conflicts with one here, the new one wins. Write it down and say what it replaced.
+
+Contents:
+1. How Claude kept failing (behaviour)
+2. The bar and the one test
+3. Writing
+4. Headers, titles and labels
+5. Numbers and claims
+6. Quotes and attributions
+7. Graphics and charts
+8. Tables
+9. Boxes, tags and colour
+10. Images, logos and faces
+11. Composition, density and variation
+12. Thesis slides and variance to consensus
+13. Key debate slides
+14. Overview slides
+15. Earnings-update and right/wrong slides
+16. Appendix slides
+17. Working with his own edited decks
+18. Review process
+
+---
+
+## 1. How Claude kept failing (behaviour)
+
+These failures repeated across decks. Check for each one before showing anything.
+
+- **Showing slides it already knew broke a rule.** Rules were written down and then broken in the next build. Check every render against the written rules before showing it. [user, earlier pitch]
+- **Copying parts of the sample decks.** Asked to emulate a deck softly, Claude lifted a recognisable element (bracketed step numbers, a quote block, a headshot row) and reused it, sometimes on several slides. He wants the feel of the sample decks and their visual style, never a refill of their layouts. See section 11 for what is allowed. [user]
+- **Repeating whatever was praised.** One liked headshot became eight. One liked device went on every slide. Praise for a thing is not a request for more of it. [user, earlier pitch]
+- **Changing little when told to start over.** "From scratch" or "restart" means a new concept, not the old slide adjusted. [user]
+- **Falling back on the same few layouts,** above all "chart with text under it" repeated, and panels of equal size. [user, earlier pitch]
+- **Making everything small.** Text was shrunk to fit boxes and to fit more in. He called this the most persistent problem. Cut content instead of shrinking type. [user, earlier pitch]
+- **Small text in big boxes, and gaps left on the page.** Size the type and graphics up until the page is full. Do not leave empty space because an element stopped early. [user, earlier pitch]
+- **Showing information without making an argument.** A slide must argue something and answer the obvious doubt. He asked "did you include the actual argument?" after slides that only displayed data. [user, earlier pitch]
+- **Building three slides at once.** Problems multiplied. Build and show one at a time unless he asks for a whole section. [user, earlier pitch]
+- **Charts made of many loose shapes.** Use native charts and tables so he can move and edit them. [user, earlier pitch]
+- **Taking an easy device and running with it.** When he asked for more visual interest, Claude added big coloured percentages and dark number boxes everywhere. "Don't get hooked to easy cop out ways to satisfy my requests and then run with those rampantly." [user]
+- **Answering "be creative" with a visual metaphor.** "Unique" and "aesthetic" do not mean a concept picture. See section 7. [user]
+- **Answering "multiple interactions" with many small parts.** A request for richer slides was answered with "a million crowded elements" and was rejected as confusing "slide element spamming". Richer means a few large pieces that plainly belong together. [user]
+- **Overthinking.** When two attempts at something special fail, build the plain, clear version in the sample decks' own vocabulary. [user]
+- **Saying a slide is done too early.** "You cannot say a slide is done until it is literally better than the best CLBT slide... take as long as you possibly need." "Obsessively iterate for clarity." Iterate on the render many times before showing. [user]
+- **Hiding what is unchecked.** Report honestly in chat every estimate, placeholder and anything not verified. [user, earlier pitch]
+- **Following other slide skills.** When he names one slide skill for a deck, do not load or follow other slide skills or slide memories from earlier pitches. Visual bans from one deck do not carry to a deck with a different look; behaviour and writing rules do. [user]
+
+## 2. The bar and the one test
+
+- **The test for every graphic: would this be in CLBT, SPHR or BLBD (the sample decks)?** Ask it before building and again on the render. If the honest answer is no, do not build it. "Really ask yourself that question before making some slop graphic you think is auraful." [user]
+- **Do not show a graphic unless 100% confident it is as good as the best sample slide.** He wants "my own thing I can look at and be like 'holy shit that's just as tuff as the CLBT key debate slide'... something nobody would even believe is AI generated." Mix elegant-and-simple slides with sample-level ones, but far more need to be sample-level. "Puzzle piece perfect." [user]
+- **For thesis slides the bar is higher still.** "I expect unfathomably perfect and CLBT, SPHR, and BLBD graphical accuracy." "Never give me a slide that isn't substantially better than even the best CLBT, SPHR, and BLBD slides. SERIOUSLY!" [user]
+- **No Claude tells on any slide.** He judges every slide first on whether it looks like Claude made it. [user]
+- **The first slides decide the pitch.** "If the judges are not immediately hooked by these slides, it's all over." Put the most care into the opening slides. [user]
+- **A reviewer's verdict is evidence, not approval.** On ILMN no reviewer ever said "better than CLBT"; the best verdicts were "level with" the best sample page. Report the verdict to him honestly. Only his verdict counts. [review]
+
+## 3. Writing
+
+### What he wants
+
+- **Plain full sentences,** about 30% of the way to ASD-STE100 Simplified Technical English, and MECE. [user, earlier pitch]
+- **"Hard vocab is chill, hard logic and flow is NOT okay."** Logic and flow matter far more than vocabulary. Proper finance terms are welcome ("bogey", "the Street", consensus, NRR, ARR), but every sentence must be easy to follow. The sample decks use hard terms with simple logic. "Feel free to use normal text if you need to." When a device makes a point harder to follow than a plain sentence would, use the plain sentence. [user]
+- **One thing per sentence, in the plainest words.** [user]
+- **Explain the set-up before the numbers;** then what is expected, why, what the market assumes and why the gap exists. [user, earlier pitch]
+- **The strongest true facts, dug for,** with the method shown when it matters. [user, earlier pitch]
+- **"We are really trying to clarity max here."** [user]
+- **Text good enough to read aloud,** and clear enough for a judge who stops listening and just reads. [user]
+- **His finance shorthand is his voice** in headers, labels and short lines: the ticker for the company ("ILMN"), "~" for about, "$1mm", "~$1.35mm/yr", "mgmt", "y/y", "HSD", "27E", "LTM", "buyside", and a spaced hyphen joining two facts ("One-time purchase - one machine lists at about $1mm"). Full sentences still read plainly. [user, from his own edited slide]
+
+### What he rejected
+
+- **Blips:** short caption-like notes that say nothing. A loose caption under a big number ("The pace has slowed", a bare "Former employees' estimates") reads as a blip. Either make the line carry a fact the reader needs, or cut it. [user, earlier pitch; review]
+- **"Short sentence. Longer sentence that explains it."** [user, earlier pitch]
+- **A bold lead-in followed by a plain explanation,** including numbered versions and versions with a colon ("Rivals are early: ..."). Write a plain sentence and bold the fact inside it. [user; review caught it twice]
+- **A sentence built as a neat pair of clauses.** "X pays the most, and Y is now being cut" was called a parallelism dressed up as cause and effect, "awful and Claudey". [user]
+- **Sentences packed with numbers.** Most good sentences on the sample slides contain no number. [user, earlier pitch]
+- **Comma glosses in labels and table cells,** such as "3.0%, a weak year" or a company name with a qualifier after a comma. [user, earlier pitch]
+- **Clever or cute headers,** ellipsis headers, comma chains, matched parallel phrases, "not just X, but Y", short punchy sentences meant to impress. [user, earlier pitch]
+- **Buy-side and consultant phrasing,** and stock phrases such as "show up in the numbers". [user, earlier pitch]
+- **"We" in timeline and catalyst text.** [user, earlier pitch]
+- **En dashes, em dashes and " / " with spaces.** (His own spaced hyphen joining two facts is fine.) [user, earlier pitch]
+- **A term used loosely.** "Do not use a term unless it is used correctly." (ILMN example: "bogey" is the buy side's number, what investors need the company to print. Tying it to a broker's quote was wrong. If the buy-side number is not known, leave the word out.) [user]
+
+### Bold
+
+- **Bold only what the reader must not miss.** No uniform bolding of every number, no random bolding. [user, earlier pitch]
+- **Bold runs to the end of the fact,** not just the number: "about **21,000 machines in use across 160 countries**", "meaning **~90% of revenue is effectively recurring**". [user, from his own edit]
+- In a table or conclusion, only two or three facts are bold. [review]
+
+### Words that claim more than they should
+
+- **"So" and similar words claim a cause.** Use them only when the cause is on the page; otherwise say why. [review]
+- **Present tense turns one period into a habit.** "Buys a third" became "bought a third in H1'26". [review]
+- **State the event in plain words, with its direction.** "The company reprices product X" does not say which way; "cuts the price of X" does. [review]
+- **Read ambiguous noun phrases as a stranger would.** (ILMN example: "6000 customers" can be read as six thousand customers; write "NovaSeq 6000 labs".) [review]
+
+## 4. Headers, titles and labels
+
+- **A header names the idea in the words an investor would use; it does not narrate the chart.** (ILMN example: "Customers Sequence More Each Year but Pay Little More" became his "Demand is Highly Inelastic"; "How Illumina Is Paid" became "ILMN's Razors & Blades", with rows "Sequencers (Razors)" and "Consumables (Blades)".) Short finance concepts make good headers. [user, from his own edit]
+- **Chart titles state a claim,** so the reader knows what to see before looking (a sample-deck example: "Fleet Age Profile Guarantees Industry Demand"). [user, from the samples]
+- **Titles state the finding in plain words** and may assume the reader knows the company. A subtitle can be as plain as the company name and ticker. [user]
+- **Labels are one to four plain words, parallel across a set.** Move dates and "estimate" to the source line, not into a row label. [user, earlier pitch; review]
+- **Section labels are free and should vary.** A header table with a rule is one option. "Just some black bolded text above it is just fine sometimes. Or even just nothing at all!" A claim-style chart title or a bold label inside a pale band also work. Do not put the same header device on every block. [user]
+- **Four ruled headers in a two-by-two read as quadrants.** Take the header off at least one block. [review]
+- **Small outlined chips that name a slide or a section read as dashboard tags.** Plain bold text does the job. [review]
+- **A header must be something the slide shows how we know.** He asked of one chart "how do you know this". A header must not name a remainder or a derived split as a proven cause. State only the disclosed facts in the header, say how any split is made in one plain caption line, and put the range in the source line. [user question; lesson]
+- **A title claims only what the evidence shows.** Orders at one customer are "orders", not "share". A title must not argue against its own source line. A header that rests on an estimate says so. [review]
+- **A header must not lead with the series that is mostly somewhere else.** If most of a rise is one minor player, name the player that matters. [review]
+- **A header stronger than the evidence gets flagged to him, not silently changed** when it is his own wording. (ILMN example: his "Sequencing is a Commodity" was supported only as "is becoming"; he was told and his words were kept.) [review]
+- **A formula can be a header** when the table under it is built on that formula (e.g. "Revenue = Volume x Mix x Price"). [user-approved build]
+- **Keep his title style** when he sets one (on ILMN: "(1/2)" part markers in bright blue, 20 pt, regular). [user]
+
+## 5. Numbers and claims
+
+### Defensibility
+
+- **"Extremely damning" and "highly defensible" pull against each other. Where they conflict, defensible wins.** The force comes from the kind of fact, not from stronger words: management's own sentence, a filed contract, a public price page, a company's filed purchases. [user brief; lesson]
+- **An estimate is labelled an estimate on the face of the slide,** not only in the source line. [user brief; review]
+- **Say "most" only about what was counted.** "Most X own one machine" can be said if it was counted (750 of about 1,000). "Most X buy the small kit" cannot be said from one customer's orders. [review]
+- **A negative claim needs its scope.** "No broker models X" became "no broker note we read splits X". "No large customer has moved" became "has disclosed moving volume". "The Street's one bear" became "a Street bear". [review]
+- **"At least" must be the true lower bound.** If the range is 7.8 to 10.6, "at least 8" is false; say "at least ~8" and say what makes it a minimum. [review]
+- **Do not turn a one-time step into a run-rate.** Annualising a single reprice that customers pass on slowly, from two data points that cannot be dated, is not defensible. Count the events, show their range and one example, and give the sample size. [review]
+- **A count of events is not a count of actors.** "17 cuts" were 17 price series at 12 customers; say both. [review]
+- **An honest count shows its parts:** "13 said no, 3 said it depends, 5 yes", not "13 no, 8 other". [review]
+- **A survey number carries the question's condition** ("if they bought one") in the same sentence as the number. [review]
+- **"Bought" is not "moved".** Purchases during a stock build are not a shift in usage. A fall in purchases smaller than the customer's own fall in output is not share loss. Lead with the hard number and say the caveat on the face of the slide. [review]
+- **"Meet a rival's price" claims the full gap.** Claim only what the evidence supports (e.g. "cut price where customers hold such quotes"). [review]
+- **An inference is not a fact.** Two facts that suggest a conclusion are stated as two facts. Drop the inference if management gave another reason or the data line covers more than the claim. [review]
+- **Say what the company said,** in its own scope: "plans to stop showing its slide", not "will stop reporting"; "guides with Q4 results", not a guessed month. [review]
+- **Check what a foreign word means for that filer.** (ILMN example: "domestic" in a Korean filing by a U.S. lab did not mean "bought in Korea".) [review]
+- **Contract claims carry only what was read.** Each bullet names which contracts have the term. Use the contract's own wording, and quote the contract that actually has the words. Do not state a term you read in two contracts as true of all. A template forced by a regulator is called that. [review]
+- **Do not claim a timing the evidence cannot explain.** A cause dated months before a jump cannot explain the jump. Claim the level as a minimum, not the jump. [review]
+- **Check a price series against a history page** before quoting a move from a chart someone sent. (ILMN example: a chart labelled "daily closes" plotted opens.) [review]
+- **Before a broker number goes beside ours, label it.** A broker's "target" beside our own illustration reads as our target; call it a "note". [review]
+
+### Consistency across slides
+
+- **Before a section is shown, read it against every earlier slide,** not only for facts but for what each slide implies. He asked "doesn't this contradict thesis 1". Both claims can hold only if the slide says how. [user question; lesson]
+- **"Nothing contradictory" inside a section too.** Common cases: a header that implies X beside a line two slides later that says not-X; a title over a source line that undercuts it; a table showing a gap the next slide says was closed; a claim that no one has done X beside a public deal where someone did. Fix by saying what was found and stating the counter-fact. [user; review]
+- **Two slides must not give two counts or two prices for one thing.** [review]
+- **Numbers must agree with the slides already shown.** When newer data would change a figure on one slide only, keep the deck's figure and show the new point separately (e.g. a dashed "next" bar with "costs not stated"). [review]
+- **Do not show the same fact twice across neighbouring slides,** or the same chart idea twice. [review]
+- **Use one verdict for one claim on every slide that mentions it.** [review]
+- **Do not claim "like consensus" for a number consensus does not model.** Say what the company states instead. [review]
+
+### One basis per quantity
+
+- **One basis for one quantity across sections.** If an earlier slide measured a metric excluding one region, every later slide uses the same basis and names it in the caption. Mixing bases can create false trends. [lesson from his question]
+- **Two different multiples for one thing need reconciling.** Say what each measures, in the label or the source line. [review]
+- **Do not let two different growth figures sit near each other unlabelled.** Use one measure on both sides. [review]
+- **Compare a growth rate with a growth rate for the same years.** Multi-year implied growth goes beside multi-year consensus, not beside one year. [review]
+- **Growth rates on different bases mislead; levels do not.** If two bases differ (one net of a one-off, one not), show levels in dollars instead. [review]
+- **One unit for "points" on a page.** Points of price and points of growth beside each other make the arithmetic look wrong. Use dollars and build up from parts. [review]
+- **Three different "per point" numbers in one section confuse.** Keep one, and name the base of any other. [review]
+- **State percentages against the thing the reader is looking at.** If the gap is measured against product B, the tag names product B. [review]
+- **A number borrowed from one product must name it** ("$1.35mm for each [named machine]", not "per machine"). [review]
+- **Say what a share is a share of,** and what a count counts ("one machine in ten", "share of each group's output run on the new machine"). [review]
+- **One number, one meaning, on a page.** If two different things are both 18.6%, round one ("~19%") so they are not confused. [review]
+
+### Arithmetic
+
+- **A table must agree with itself.** Shares a reader cannot reproduce from the table's own columns look wrong. Compute them from what is shown. [review]
+- **A split that is shown must add up.** [review]
+- **Rounded parts must add to the rounded total they sit beside.** $60mm and $46mm make "$106mm", not "~$105mm". [review]
+- **Multiply any "per unit" figure through and compare it with the total on the same slide.** A per-point EPS figure times the points exceeded the whole EPS gap because it ignored flow-through. Give a thesis its pro rata share of the total. [review]
+- **A conclusion built on rounded numbers can fail unrounded.** Check the claim on the unrounded figures; keep only the conclusion that survives (often plain arithmetic). [review]
+- **Do not leave arithmetic to the reader.** "Customers do 25% more and spend 38% less" hides a step. Give each step its own column in one form: price -50%, volume +25%, spending -38%. [review]
+- **A derived number must say what it is.** "Price -22%" in a floating tag leaves "price of what?". A sentence ("each year the price of a unit fell about 20%") beats three tags, and "about 20%" avoids figures the reader's own arithmetic will not quite reproduce. [review]
+- **Say how a number was sized, the right way round.** If thesis 1 was sized directly and thesis 2 is the remainder, do not say "thesis 1 is the rest". [review]
+- **Prefer "140% more" and "20% more" to "2.4x" and "1.2x"** in a conclusion for a general reader. [user, from his own edit]
+
+### Honest counter-evidence
+
+- **Honest counter-evidence goes on the slide once, in one sentence,** and frames the evidence correctly (e.g. "19 of 21 customers said their discount did not change, so these quotes are cases"). [review]
+- **A fact that cuts against the short needs its line.** If analysts raised targets, say so, and say where the targets sit against the price. If a quarter beat before a one-off and missed after it, say both in that order. [review]
+- **Do not let a panel argue against the title.** If the company's own sample helps the other side, say what is true in every case, call the sample the best case and say why, and show later data honestly. [review]
+- **For a short, do not be positive by reflex,** and do not hide where the pitch was wrong. [user]
+- **Tell him what the slides do not settle.** Put open weaknesses in the evidence notes and in chat, not on a slide, unless he asks. [lesson]
+- **Flag issues on slides he did not ask to change** instead of silently fixing them. [review]
+
+### Units
+
+- **Dollar units follow his shorthand on every slide:** millions are "mm" ("$137mm", "~$46mm", "$0.67mm"), never "$137M"; thousands are lower-case "k" ("$670k"). This covers slide text, chart labels, table cells and source lines. Build scripts and working notes may keep "$M". [user]
+- Billions as "bn" ("$2.2bn") was Claude's reading of "match them", not yet confirmed by him. [unconfirmed]
+- If he says to leave a slide's units as they are, leave them and do not raise it again. [user]
+
+## 6. Quotes and attributions
+
+- **Quotes are good.** "Use quotes (they are good)." Pick quotes that prove something. Find better quotes; look for equity research written after earnings. [user]
+- **A management quote gets a face.** "Have circles for faces for quotes." [user] But see section 10 on repeats.
+- **Quotes vary in form across slides:** a tinted dashed box, a white box with a photo, a ruled quote (navy rule, grey rule), a divided band, large quote marks, a row beside arithmetic. Four identical quote boxes in three slides was flagged. The same quote in the same form as an earlier slide gets a new form. [review]
+- **His quote style (from his own edit):** a coloured rule beside the quote, one bold black phrase, one phrase in the accent colour, and an italic attribution at the right. A small, light, centred, italic bridge line can lead into it ("A large customer confirms this trend ..."). [user]
+- **Italic bridge lines with an ellipsis** should not appear on most slides of a section. Keep a few. [review]
+- **Jargon inside a quote gets a plain gloss in square brackets** ("[unit-for-unit]"). A speaker's words that need a year get it in brackets ("mid next year [2025]"). A noun the reader would misread gets a bracket ("the [research] market"). Any joining word we add goes in brackets. [review]
+- **Check who the speaker is, and what he was talking about, before a quote supports a claim.** A customer quote may come from someone who already did the thing you say they cannot do. A remark about each customer's first year is not a remark about a date. A past CEO is "its then CEO". Re-check every quote against its transcript. [review]
+- **An ellipsis must not cut the half of a quote that weakens it,** and must keep the words the conclusion leans on. A broker's qualifier stays in. A quote's opening hedge ("It seems that") and the question it answered are part of it. [review]
+- **An attribution line describes the question asked,** not the use we make of the answer. [review]
+- **A quote's speaker and setting go in the attribution when they change how it reads** ("CEO of rival X", "on the industry's annual meeting"). [review]
+- **Two expert calls a day apart with the same background are one voice.** [review]
+- **A second remark by the same speaker can do more than our gloss.** If the speaker later said the thing you were explaining, use his words instead of yours. [review]
+- **A quote from the user's own deck can usually be verified.** Look for the source in the team's logs before calling it unverifiable. [review]
+- **A quote from an event with no transcript on file gets a check note** (URL, date read, exact words confirmed) in the project's index. [review]
+- **A share or estimate attributed to people carries its sources.** Do not blend three people and an instrument count into one figure; say what each said. [review]
+- **A long quote is fine** if it is the only long text on the slide, large enough to read, with key phrases in the accent colour. [user]
+
+## 7. Graphics and charts
+
+### What a graphic must be
+
+- **"There are so many types of normal graphs you can choose from."** Explain numbers with normal chart types (bars, lines, pies, waterfalls, bridges, tables) made rich with overlays, as the sample decks do. They "would never do" an invented diagram. [user]
+- **Or build from the company's real things.** A strong sample graphic (CLBT's Key Debate) is rows of the company's own product images, a short description and one metric column, joined by arrows. Its strength is that it uses real things and carries the argument with one number per row. [user, from the samples]
+- **No invented abstract diagrams.** A two-rectangle "width is data, height is price, area is revenue" diagram was called incoherent nonsense and "modern art looking rectangles". [user]
+- **No concept pictures or metaphors built from big shapes.** A price "staircase" silhouette with text inside it, products standing on steps, a forking dashed path: "utter slop... something that'd never be in CLBT, SPHR, or BLBD... do not [do] whatever that was ever again." None of the sample decks contains an infographic. [user]
+- **"Unique" means ordinary parts done very well:** a header rule, a quote with its source, a few bold bullets, real charts with good labels, logos, product photos, a box with one number and a sentence, numbered boxes. Creativity is choosing and arranging those parts for this argument. [user]
+- **"I want creative graphics that flow well and aren't retarded looking and hard to read."** [user]
+- **Never draw unit pictograms** (rows of squares where each square is N units) or anything that needs a sentence to explain how to read it. [user]
+- **Never use progress-bar rows,** or a tick mark standing for an earlier value. [user]
+- **Anything that needs a key to decode is out.** [user]
+
+### Necessary and obvious
+
+- **"If it's not immediately obvious exactly what's going on in a graph, then it should be chalked."** A two-line chart of one share against another failed this ("I really don't know what's going on"). [user]
+- **One idea per chart.** Two different measures on one pair of lines confused him. [user]
+- **Lead with what matters in a graphic.** An arrow with text above it took over a graphic while the share of revenue, which mattered more, was hard to read. [user]
+- **A chart that only draws its own header is not needed.** A line from 45% to 84% under a header saying "84%" adds nothing. Replace it with something that adds a fact. [review]
+- **A chart must add something the deck has not shown.** If a chart already appeared, show a new angle (today and next, over a band of what discounted customers pay). [review]
+- **Not everything needs a chart.** Two logos side by side with a few lines under each can beat a graph. Never add a chart to fill space. [user]
+
+### Scale and axes
+
+- **No cut axes and no break marks. (replaces an earlier rule)** "Keep things real to scale and just work around it with text boxes and stuff." A reviewer had advised cutting axes; he disliked the white break lines. A number line that starts at -12% is also a cut axis. When one value dwarfs the others, leave it out and state it in a text box. [user]
+- **The story should still be the largest thing in the chart.** Arrange or select the data so the bars that carry the argument are not slivers, without breaking scale. [review, adjusted by the user's rule]
+
+### Style
+
+- **Keep charts small and plain, with thin bars,** as the samples do: labels about 10 to 11 pt, value labels in black bold, a bold legend or labels on the bars. [user, from the samples and his own edit]
+- **Less colour mass.** "Absolutely giant fat rectangles... super bright colours" were rejected. The samples use "lots of little coloured rectangles". [user]
+- **Label bars on the bars, in one form** ("21% more units in 2024", "30% more cases needed"). The first dashed bar can carry the key; drop the legend row. [review]
+- **Label one-year steps as steps** ("Q3'23 to Q3'24"), or three bars read as two years. Never "year to Q3 2025". [review]
+- **Tags over bars need no sticks when they sit just above their pairs.** A stick that ends in a gap points at nothing. [review]
+- **Use overlays that explain:** dashed outlines for projected or missing amounts, a dashed frame round the bars that matter, a callout box inside the chart, an arrow carrying a multiple, a plain line under a label. His own edit cut a brace and its sentence when the conclusion box already said it, so do not add overlays that repeat. [user]
+- **Alignment:** tags, a dashed frame and a callout over the same bars share their left and right edges; frames end on the column edge. [review]
+- **A floating range box over earlier bars with tags on sticks is a sample chart rebuilt.** Use a plain line under the label instead. [review]
+- **Never several bar charts on one slide,** or one chart type used again and again. [user]
+- **Thin bars beside tiny rounded label chips are "textbook Claude".** [user]
+- **Do not chart from one person's recollection** (e.g. market share from one former employee). [review]
+- **Blocks can feed each other with a drawn shape:** a pale band whose edge points down into the next block, a block whose end is an arrow point toward the next panel, a brace from a table into a number. Widths can carry a split (a two-tone bar 65% / 35% wide). [user, from his own edit]
+
+## 8. Tables
+
+- **Brutalist and tight.** No banded rows, low cell padding, first column left-aligned and the rest centred, no commentary inside cells. Small, well-coloured tables pasted from Excel are welcome. [user]
+- **A perfect table of matched numbers is "INSANELY Claudey":** plus and minus signs in front of every percentage, a perfect layout, rows of matched numbers. [user]
+- **No sign on every percentage.** In a sample-style table a cut is shown in red brackets and a raise in plain green. [review, following the user's rule]
+- **A table can replace three boxes.** Three boxes in three styles in a row read as dashboard cards; a table with one emphasised row does the same work with less. [review]
+- **Mark the key cell or row once:** a dashed frame, a pale fill, a grey rounded band, or indented lines under the rows they explain. Do not use the same marking on every table. [review]
+- **Row labels stay one to four words,** with dates and "estimate" in the source line. [review]
+- **A table compares only what it is there to compare.** Extra columns can open contradictions with other slides. [review]
+- **A table and plain text are welcome when well made.** He asked for a table and said text is fine. [user]
+- **A variance table's Source column gives reasons, not more numbers.** Every Impact cell answers one question: what the row is worth against consensus. [review]
+
+## 9. Boxes, tags and colour
+
+### Boxes
+
+- **Use the sample decks' box vocabulary, in the deck's palette (replaces an earlier caution about lifting sample elements):** rounded-corner boxes, dashed rounded boxes with a light tint, dark rounded boxes with a big number, callout boxes inside charts, dashed frames round the bars that matter, arrows with a multiple on them, quotes in tinted rounded boxes with highlighted phrases and an italic attribution. "Have boxes like CLBT, SPHR, and BLBD does." What must stay new is the content, the graphic idea and how the pieces lock together. [user]
+- **His conclusion box (from his own edit):** a grey dashed rounded box, centred, a little larger than body text, with the two key numbers bold. [user]
+- **The same box style on every slide is a repeat.** Vary across a section: a ruled quote, a dashed frame with its matching box, a pale panel with no outline, one dark strip. [review]
+- **A dark box is for once a section.** A dark block with white text is powerful once. A dark box that only restates what is beside it is the heaviest and emptiest thing on the page; make it a slim strip or cut it. [user; review]
+- **A box that repeats the table above it is empty.** Put the extra fact inside the table instead. [review]
+- **Leave no hole inside a box.** Fill an empty corner with the line that leads on. [review]
+- **Three outlined boxes with matched coloured numbers in a column read as a mould.** Use plain coloured numbers beside their text. [review]
+
+### Tags
+
+- **A tag is a white box with a thin black or dark-blue outline, and the colour only on the number.** Green, red and blue outlines round green, red and blue numbers were "a weird mistake". [user]
+- **A tag must be a sentence with a subject.** "Moving: -62% to -83%" was not understood; "A customer that moves to the new kit pays 62% to 83% less" was. [review]
+- **Large coloured percentages only where they have a purpose.** In one block they looked "odd and out of place". Large coloured numbers are for the one or two figures a slide is about. [user]
+
+### Colour
+
+- **Most of each page is black text on white.** Colour goes in small areas: a few thin bars, one tinted box, an accent number, logos. [user, from the samples]
+- **"You don't want every slide being ultra contrast colour spam. Use all the little tricks you have up your sleeve conservatively."** Vary saturation from slide to slide: one slide nearly all pale tints, another with the section's one dark block. [user]
+- **Green for positive numbers and changes, red for negative,** as the sample decks do. [user]
+- **Colour must mean one thing per slide.** If bright blue is a product in one chart, it is not a different measure in the next. If red marks this thesis's step, put our other numbers in another colour; set a red logo in grey if it clashes. [review]
+- **A colour or dash that means one thing in one chart means it in the next** (e.g. grey is before, navy is now; dashed outline is only our projection). [review]
+- **Avoid weak grey as a default colour and default-looking tints.** [user]
+- **Make the graphics and colours right for the company** being pitched. [user]
+
+## 10. Images, logos and faces
+
+- **Always pull logos and images from the internet and make them look good.** When one cannot be found, leave a labelled placeholder for him. Good skeletons with placeholders are valued. [user]
+- **Search for new images for each section.** [user]
+- **"Make the logos far more clear... so they know who the competitors are."** A product photo and a typed name do not tell a judge who the rival is. Put each maker's logo large above its product. [user]
+- **A logo can stand in for a typed name.** [user]
+- **Logos in a row are sized by eye weight, not height.** Crop a mark with a tiny wordmark to the mark; make a loud logo smaller than a thin one. [review]
+- **A picture is of the thing named under it.** The picture, the name and the price under it must be the same model, or the line says which model the price belongs to. [review]
+- **A cropped product photo that touches its frame reads as a mistake.** Use the whole product. [review]
+- **A row with no picture among rows with pictures reads as a hole.** Make it a plain line under the pictured rows. [review]
+- **Faces: one person's photo on two slides at most, and two different photographs.** Further quotes from that person go without a photo, each in a different form. [review]
+- **A screenshot has to show the fact it is there for.** A page header, an amount and a supplier name prove nothing. Crop to the line that holds the fact and put a dashed frame on it. "What the pages say hardly matters, but the word that plants the idea must be visible" (his note on a sample slide). [review, from his note]
+- **Foreign-language crops get a plain English line beside each one,** fitted in the space the crops leave, and a label tying them to the method ("One of the 189 findings"). [review]
+- **Vary how crops are framed across sections** (dashed blue frames in one section, red solid frames in the next). [review]
+
+## 11. Composition, density and variation
+
+### Variation
+
+- **Variation, said "a million times".** Every slide very different from the last, with "extremely creative new ways to represent the information". "High variance between slides and density." [user]
+- **Diversity of graphics is decided before building.** "Before you make it truly examine how much diversity needs to be displayed in the graphics." Keep a list of devices already used in the deck and do not reach for them again without a reason. [user]
+- **A layout must not be the last section's layout with new parts.** Recompose instead. [review]
+- **Vary how each slide's conclusion is shown:** a solid grey box with logos, a dashed box, two lines between black rules, a pale block, indented lines inside a table, a line under a rule, a white box with a thin outline. [review]
+- **Vary how slides end** so no single "per point" box becomes a mould. [review]
+
+### Copying the samples
+
+- **Do not pour content into a remake of a sample layout,** even loosely. "Shoehorning information into a vague remake of the CLBT slide layout... slide element spamming." He called one attempt "trying to copy CLBT too directly". The visual vocabulary is wanted; the whole layout is not. [user]
+- **"Literally copy" is an instruction for the slides it names, and only those.** When he asks to copy a sample's layout for a slide, do it for that slide. The no-shoehorning rule still holds everywhere else. [user]
+- The sample decks are for understanding soft versus hard suggestions and what makes a strong slide. [user]
+
+### Composition
+
+- **Every slide needs several graphics that interact, not one small idea.** "You, for every slide, are meant to come up with not just one singular little graphic idea, but rather multiple interactions of multiple graphics. Start big and build details in." Plan the slide as one large composition first (the two or three big pieces and how they feed each other), then build detail inside each piece. [user]
+- **Fewer, larger pieces.** "Multiple interactions" means a few large pieces that plainly belong together, not a dense assembly. Small text and "a million crowded elements" are "textbook Claude". [user]
+- **A page runs as a chain to a stated conclusion.** Evidence side by side with no "so what" is not enough. His note on a sample slide: the bottom right "sums up what the sell side gets wrong in a sentence... It is the slide in two sentences." [review, from his note]
+- **A fact belongs in the block whose header it proves.** [review]
+- **Prove one argument several ways:** product, data and a primary-research quote, then a takeaway that sums up in a sentence or two and sets up the next slide. [user]
+- **A loose statement in an empty space feels random.** Anchor that space with something designed. [user]
+
+### Density and type size
+
+- **Density about the sample decks' own level, slightly above at times. (replaces an earlier rule)** He first asked for slightly lighter slides than the samples, then asked to raise density by 10 to 15%. Carry density with graphics and boxes, not paragraphs. [user]
+- **Body text at a normal size** (on a 10-inch 4:3 page, about 11 to 12 pt; chart labels 10 to 11 pt; only a key number or key line larger). Plain black paragraphs at 14 to 15 pt were "abs giant" and unformatted. [user]
+- **Stop filling slides with plain black text.** Put conclusions and quotes in box styles and format the rest (bullets with a few bold phrases). [user]
+- **Tighter is fine when nothing looks crowded.** His own edit brought body text down to about 11 pt with less air. [user]
+- **Small sources:** one short source line under the footer rule on each content slide. This is the only small text allowed. Small grey italic notes anywhere else are "the enemy". [user]
+
+## 12. Thesis slides and variance to consensus
+
+- **Everything in the context of the stock.** "Make the story and fully fleshed out argument and like quantitative yield and like variant assumptions exceptionally clear. We need to super clearly explain what we are variant from and why it matters and what matters most for the stock. Everything needs to be in the context of the stock rather than like just what makes an interesting story. After all, it's a stock pitch competition." [user]
+- **Every thesis slide says what the Street or management assumes, what we assume, and what the difference is worth** to revenue, EPS or the multiple. [user brief]
+- **Variance against consensus, the multiple and the downside must be extremely clear,** and the slides must explain how the evidence leads to the ending assumptions or downside. [user]
+- **Each slide's last line is the variant assumption in the model's own terms** where there is one (e.g. "segment revenue down 5.5% in 2027 against consensus at X"). [lesson]
+- **Use all of the evidence.** "Pull out all the cards for the arguments, feel free to literally dump all the possible evidence we have at this and organize it perfectly, it could literally be 8 slides." "Truly magnify and show off the level of diligence we completed." "Make a lot of slides like 5+ for sure." [user]
+- **Search all the data available, and beyond.** Old decks may hold useful arguments, but search everything for the strongest true evidence. Old formatting is not to be copied. [user]
+- **A methodology section where alternative data carries the conclusion** (SPHR was the reference). Show the method in a few numbered lines. [user]
+- **A methodology must produce the results shown.** Each result on the page has its step. [review]
+- **The theses share the gap to consensus.** A title or sentence must not give one thesis the whole gap. Split it and say how each part was sized. [review]
+- **A catalyst line says which outcome proves the view** (e.g. "a guide at or below X shows the pressure has not eased"). A line that lists numbers without a test can read as bullish. [review]
+- **A causal subtitle that the slide's own count undercuts becomes a forward one** ("gives customers a lever on price in 2027"). [review]
+- **Valuation not yet settled is labelled an illustration.** [lesson]
+- **His variance-summary skeleton** is a table headed KPI, FY Consensus, Our View, Source of Variance, Impact, under the subtitle "What makes the stock go down?" (for a short). Use his skeleton when he gives one. [user]
+- **His own earlier pages are "a great starting point":** use their arguments, not their old formatting. [user]
+
+## 13. Key debate slides
+
+- **The Street's view against ours, setting up the thesis arguments** "exceptionally well", "decently MECE", "the most well explained and nice looking slide you have ever done". [user]
+- **Qualitative first.** "Be more qualitative with the understanding of the key debate for now, we can get quantitative more later." Judges must understand "extremely clearly", "in a simple and well presented way that's completely unique", what the debate is and our take against the Street's. [user]
+- **Far fewer elements and words,** one large picture that carries the debate, real images in place of chips and bars, numbers only where a judge needs one. [lesson from his verdict]
+- **Our first point must answer the Street's first claim head-on,** not with a figure that sounds like agreement. [review]
+- **Name the rivals' products,** not just a logo and a price. [review]
+- **The plain version in the sample decks' vocabulary is acceptable** when ambitious versions fail (he moved on after a plain two-part Street View / Our View slide). [user, by acceptance]
+
+## 14. Overview slides
+
+- **An overview slide must not make a thesis's point for it.** "MECE with the thesis and key debate arguments." Its pieces should line up with the arguments that follow. A useful device: a column that names where in the deck each fact is argued ("Not in dispute", "Thesis 1", "Thesis 2", "Key Debate"). [user]
+- **A banner that is "not useful or MECE with anything"** should be replaced. "New can just be text... just like make it good and table about the most important MECE things." [user]
+- **An industry overview should talk about the competitive landscape in detail** (who the competitors are, how products compare, pricing gaps). [user]
+
+## 15. Earnings-update and right/wrong slides
+
+- **He may ask for a sample layout to be copied** for an earnings update ("an absolute perfect blend of CLBTs and SPHRs. like literally copy what they both did"). Do it for those slides only. Sample devices that worked: a results bank table with a filled header row and coloured deltas; a price chart with dashed call-outs and grey number boxes; "Where We Were Right / Wrong" halves with prediction-against-actual boxes (actual filled); a numbered list with a logo standing in for a name; old / new / our-projection bars. [user]
+- **"Say where we were right and wrong."** "How off we were" means numbers and admissions: the write-up's figure beside the actual, in boxes. [user]
+- **"Wrong" must be wrong.** A claim that cannot be tested yet is "unproven". A real error (e.g. a wrong base for a percentage) goes in the wrong boxes. [review]
+- **A "right" verdict needs the like-for-like test.** A next-year figure against this quarter's actual tests nothing; pair like with like. [review]
+- **Do not call the same event "new".** If the write-up already named a catalyst, it is "Catalyst Still Ahead". [review]
+- **Keep his subtitle and headers** when he wrote them. [user]
+
+## 16. Appendix slides
+
+- **Appendix slides are "messy dumps of stuff".** A first appendix of many new one-idea charts was rejected: "you've got it all wrong". [user]
+- Follow the sample decks' appendices: a single image, a screenshot with a caption, a photo gallery, a text dump (bios, history, method notes, source lists), logos. "The less graphs you make the better." [user]
+- **When a chart is needed, reuse a whole old slide recoloured** to the deck's palette rather than drawing a new one ("it'll look really sweaty" in Q&A). [user]
+- **Include** a detailed management slide (bios, prior roles, tenure, ownership), sources and references, scrape methods with screenshots, the original write-up, and an annotated stock chart. [user]
+- **A scored write-up works:** the submitted write-up with passages underlined and numbered, and a scorecard row each (what we wrote, what happened, a one-word verdict). [user-approved build]
+- **Keep appendix material out of the main argument:** extra context, not restated theses. [user]
+
+## 17. Working with his own edited decks
+
+- **His own edit of a slide is the best evidence of his taste.** Study what he changed piece by piece and write it down. [user]
+- **Keep his words.** His headers, subtitles and title style stay as he wrote them. If evidence does not support his wording, tell him; do not rewrite it. [user]
+- **Build on a copy, never write to his file.** When he sends a deck to be edited, save a copy as the input, rebuild slides on the copy, and leave his file untouched. The master he edits by hand is never written to. [user-established practice]
+- **Leave untouched what he did not ask to change.** If he says "leave it", do not change it or raise it again. [user]
+- **"Go back to this slide design" means restore it as it was.** Drop later additions. But keep the deck's current numbers, and tell him when a restored design carries a different number from his screenshot. [user; lesson]
+- **A graphic he liked can be asked for again, somewhere else.** Use it as it was and tell him if it now appears on two slides, until he decides. [user]
+- **Check his own older figures** against the evidence and tell him when one is off; do not silently overwrite his deck. [review]
+
+## 18. Review process
+
+- **Self-check before showing.** Render every slide and check it against this file, the sample pages at the same size, and the deck's own corrections. [user]
+- **Use fresh reviewer agents** with the render, the sample pages and these rules, and fix what they find before he sees the slide. A reviewer told to be hard to please always finds something; the findings on claims and clarity are worth fixing. [review]
+- **Use separate reviewers for different jobs:** one reads all slides in order only for contradictions; others fact-check each claim against the sources and recompute every number. On ILMN the numbers were always right; the problems were in logic and wording. [review]
+- **Check the quotes against transcripts every round.** [review]
+- **Write every new correction down** in the deck's corrections log, in his terms, with the slide it came from, newest at the bottom, saying what it replaces. Carry general ones into this file. [user]
+- **After each round, list in chat** each placeholder and what it needs, each estimate, anything unchecked, and anything left for him to decide. [user]

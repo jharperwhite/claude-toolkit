@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-toolkit",
+  "description": "Personal Claude Code toolkit: pitch-deck slide skill, slide kit and working rules.",
+  "owner": { "name": "claude-toolkit" },
+  "plugins": [
+    {
+      "name": "pitch-deck",
+      "description": "Builds and critiques stock-pitch slides to the standard of the CLBT, SPHR and BLBD sample decks, on any deck's master, with a python-pptx kit and a Windows/macOS renderer.",
+      "source": "./plugins/pitch-deck",
+      "category": "productivity"
+    }
+  ]
+}

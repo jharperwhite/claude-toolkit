@@ -1,0 +1,141 @@
+---
+name: pitch-deck-slides
+description: How to build, edit or critique slides for any of the user's stock-pitch decks (long or short pitches for student investment competitions), to the standard of his three sample decks (CLBT, SPHR, BLBD). Use it before making any slide or slide skeleton, when adding to a pitch deck's .pptx, when the user shares a slide screenshot for feedback, when he asks for earnings-update or right/wrong slides, and whenever he says a slide looks like Claude, generic, blippy, shoehorned, too small, slop, or the same as the others. Works on any deck: each pitch folder keeps its own deck profile.
+---
+
+# Pitch-deck slides
+
+The goal is slides that look as if the people who made the three sample decks had made them for this pitch: confident, simple, varied, easy to read, full of real evidence, and nothing like a machine's default output. The user judges every slide first on whether it looks like Claude made it.
+
+This skill carries the user's taste to every pitch. What belongs to one pitch (its master, palette, finished slides, its own corrections) lives in that pitch's **deck profile**, not here.
+
+## Files
+
+In this skill (read them; they are the user's taste):
+- `references/sample-deck-notes.md`: the user's own notes on what makes each sample slide good. **Read it in full before the first slide of a session.**
+- `references/samples/`: the three sample decks (CLBT, SPHR, BLBD) as PDF, and `user-notes-original.pdf` (his notes beside the slide images). Render pages to PNG with PyMuPDF and look at them; do not rely on extracted text.
+- `references/taste-rules.md`: every general correction he has given, by topic. **Read it before building.** It wins over anything older in this file when they conflict.
+- `references/measurements.md`: type sizes, colours and words per slide measured from the samples.
+- `references/build-notes.md`: python-pptx, rendering and data lessons.
+- `references/user-examples/`: a slide he rebuilt himself (the best evidence of a finished slide) and graphics he rejected.
+- `references/deck-profile-template.md`: the template for a new pitch's profile.
+- `kit/deck_kit.py`: shared slide helpers (text measuring, charts, tables, boxes, tags, braces, logos). `kit/render.py`: renders slides to PNG and merges one-slide files, on Windows or macOS.
+
+In each pitch folder:
+- `.claude/deck-profile.md`: that deck's spec, palette, finished slides and the devices each uses, that pitch's own corrections, and where its model, evidence and outputs live.
+
+## Start of every session
+
+1. **Find the deck profile** at `.claude/deck-profile.md` in the pitch folder. If there is none, make one: copy `references/deck-profile-template.md`, find the user's master .pptx (ask if it is not in the folder), read it with python-pptx (page size, layouts, title and subtitle placeholders, fonts, theme colours, logo, rules, footer, any header element) and fill the profile in. Show the user the spec in a few lines before the first slide.
+2. **Read** `sample-deck-notes.md`, `taste-rules.md` and the profile. Look at the sample pages as images.
+3. **Know the pitch.** Slides come after the argument. Follow the pitch folder's CLAUDE.md for reading the research. For each section, search all of the evidence (notes, filings, calls, expert calls, broker research, the model, outputs) and go beyond the folder when it helps (company sites, filings, product pages), saying in chat what came from outside. Use agents for wide reading. For each slide, write down the one thing the reader must believe and the questions a skeptic would ask, before any layout.
+4. **Set up the kit** in build scripts:
+   ```python
+   import sys; sys.path.insert(0, KIT_DIR)        # this skill's kit folder, or a copy next to the scripts
+   import deck_kit as kit
+   kit.configure(master=MASTER_PPTX, assets=ASSETS_DIR)   # palette and font come from the master's theme
+   prs, header_tpl, layout = kit.open_deck()
+   ```
+   Read colours as `kit.NAVY` etc. after `configure()`. If the skill's folder is not at a known path, copy `deck_kit.py` and `render.py` into the pitch's artifacts folder and record that in the profile.
+
+## What is fixed and what is free
+
+**Fixed by the deck's master:** page size, fonts, title and subtitle treatment, the rule under the title, logo placement, the footer rule. These are in the profile.
+
+**Fixed by the user, on every deck:** colours from the deck's palette in small touches; green for positive numbers and red for negative ones, as the samples do; the amount of saturated colour varied from slide to slide; one small source line under the footer rule on every content slide, and no other small notes anywhere.
+
+**Free, and expected to change on every slide:** layout, the central graphic, kinds of boxes, chart types, where images go, type sizes within the readable range, how sections are divided and labelled. "Humans are high variation and make things work, they do not work backwards from a mould."
+
+## The anchors
+
+- **Colour and texture from SPHR:** clean high-pop logos used generously, no fear of green and red for changes.
+- **Design from CLBT first, with BLBD and SPHR close behind:** flow, invented graphics, brutalist tables, big readable type, contrast blocks used once.
+- **Density about the samples' own level:** roughly 180 to 240 words on a typical content slide, carried by graphics and boxes, not paragraphs.
+- **Images from the internet:** the user has given standing permission to download logos and product images for his decks. Prefer press kits, official product pages and Wikimedia Commons; convert to PNG; check for white boxes and outdated marks; save them in the pitch's dated assets folder; leave a labelled placeholder when a good one cannot be found.
+- **CLBT's visual vocabulary, recoloured to the deck's palette:** rounded-corner boxes, dashed tinted boxes, dark boxes with a big number, callouts inside charts, dashed frames around key bars, arrows carrying a multiple, quotes in tinted rounded boxes. What stays new is the argument, the chart and how the pieces lock together.
+- **The test for every graphic: would this be in CLBT, SPHR or BLBD?** Ask before building and again on the render. No concept pictures or metaphors drawn from big shapes.
+- **Clarity first.** "Hard vocab is chill, hard logic and flow is NOT okay." Write in ASD-STE100 style. When a device makes a point harder than a plain sentence would, use the plain sentence.
+- **Several interacting graphics per slide.** "Start big and build details in." Compose the two or three large pieces and how one feeds the next, then build detail inside each.
+- **Every slide ends on the stock.** What the Street assumes, what we assume, what the difference is worth. "It's a stock pitch competition."
+- **Defensible beats damning when they conflict.** Force comes from the kind of fact (management's own sentence, a filed contract, a public price page), not from stronger words. An estimate is labelled an estimate on the face of the slide.
+- **"Literally copy" is an instruction only for the slides he names** (as he did for earnings-update slides). The no-shoehorning rule stands everywhere else.
+
+## The principles, from the user's notes
+
+**Variation is the first rule.** No two sections of a slide alike, no two slides sharing a skeleton. Vary box types and colours. Let one slide be dense and the next a single large graphic.
+
+**Flow, not quadrants.** A 4:3 page makes four equal quadrants look worse. Prefer a flow down one side with something striking on the other, sections of unequal size, and parts that cross into each other (a table row that runs into the sentence that concludes from it, a brace that ties a chart to its meaning).
+
+**Build graphics from normal charts and the company's real things.** A normal chart made rich with small overlays, or a bespoke arrangement of real things (product images, logos, a table with one metric column). Never an abstract diagram whose encoding has to be explained.
+
+**A chart must be necessary and obvious.** If it is not clear at once what a chart shows, cut it. Give it a title that states the claim. One idea per chart. Everything to scale: no cut axes, no break marks. Keep charts small with thin bars.
+
+**Not everything needs a chart.** Two logos side by side with a few lines under each can beat a graph.
+
+**When you chart, vary the type and make it rich.** Never several bar charts on one slide (unless he asked for a copy of a sample page that has them). Waterfalls, pies with clean labels, lines, ranges, bridges, with brackets, dashed outlines for projected or missing amounts, arrows, short labels.
+
+**Colour in small areas.** Most of each page is black text on white. No giant fat rectangles in bright colours. Vary saturation across slides. Large bars take the pale colour and small ones the dark colour. A dark block with white text once in a section.
+
+**Tags and number boxes:** a white box with a thin black or dark outline, colour only on the number inside.
+
+**Section labels vary:** the master's header element, plain bold text, a claim-style chart title, a bold italic lead-in, or nothing.
+
+**Text at a normal size:** body and bullets 11 to 12 pt on a 10-inch page, chart labels 10 to 11 pt, only a key number or short key statement larger.
+
+**Real images:** logos, product photos, document crops with the key fact framed, faces beside quotes. Each kind sparingly.
+
+**Simple, confident writing:** like a clear textbook for a bright 13-year-old. Good enough to read aloud, clear enough for a judge who stops listening and just reads. His finance shorthand is welcome in headers and labels (ILMN-style tickers, ~, $1mm, mgmt, y/y, HSD, rev/Gb).
+
+**Prove one argument several ways:** product, data and a primary-research quote, then a takeaway that sums up and sets up the next slide.
+
+**Show the method** in a few numbered lines when numbers come from a model or a scrape.
+
+**Tables:** brutalist and tight, no banded rows, low padding, first column left and the rest centred, no commentary in cells, the concluding row emphasised and tied to a stated conclusion.
+
+**Quotes** that prove something, key phrases in the accent colour, a face for management.
+
+**Honesty:** say where the pitch was right and where it was wrong. For a short, do not be positive by reflex. Put the strongest counter-fact on the slide once, in one sentence.
+
+**Placeholders:** for anything you cannot make well, a grey box saying what goes there and what argument it makes.
+
+## What the user hates
+
+- Small grey italic notes anywhere ("that is the enemy"). The one source line is the exception.
+- Invented abstract diagrams ("modern art looking rectangles"), concept pictures, metaphors.
+- Any graphic or sentence whose logic takes work to follow.
+- Cut axes and break marks.
+- Tag outlines in the same loud colour as the text inside.
+- Big blocks of saturated colour; the same high-contrast treatment on every slide.
+- A device used because it is easy (a dark number box, a big coloured percentage).
+- Unit pictograms (rows of little squares) and progress-bar rows with a tick for an old value.
+- Thin bars beside tiny rounded chips; "perfect" tables with plus and minus signs on every number.
+- Slides mostly of plain black text, and text much larger than the samples'.
+- Small text, and text sized to fit a box instead of the reader.
+- Number spam.
+- Rhetorical flourishes, neat paired clauses, short punchy sentences, "not just X, but Y".
+- A short bold lead-in (with or without a colon) followed by a plain sentence that explains it.
+- Bolding that is uniform or random.
+- Labels with comma glosses or long uneven wording; ellipsis headers.
+- Several bar charts on one slide; one chart type again and again.
+- Banded table rows and default table formatting.
+- Perfect quadrants, equal thirds, "chart, text under it" repeated.
+- Weak grey as a default colour.
+- Shoehorning: a sample slide's layout refilled with new content.
+- Repeating a device because it worked or was praised once.
+- Empty space left because an element stopped early.
+- Changing little when asked to start over.
+
+## Working loop
+
+1. Read `taste-rules.md`, the sample notes and the deck profile.
+2. Settle the slide's argument in one sentence, and the skeptic's questions.
+3. Sketch two or three graphic ideas in words. Drop any that match a sample slide's layout or a slide already in this deck (check the profile's device list). Pick the one that explains most.
+4. Build with native objects (real charts, real tables, text inside its shape) in a dated script in the pitch's artifacts folder. Never write to the user's master or to any .pptx he sent; build on a copy.
+5. Render with `kit/render.py` and look at the slide beside two sample pages at the same size: type as large, page as full, colour no greater, every graphic obvious at once, nothing copied.
+6. Send a fresh reviewer agent the render, the sample pages, "What the user hates" and `taste-rules.md`; for numbers-heavy slides also a fact-checker that recomputes every figure against the sources. Fix what they find before the user sees the slide.
+7. Show one slide at a time where possible. In chat, list each placeholder, each estimate, and what the slides do not settle.
+8. **After feedback, file every correction in his terms, the same day:** a rule about his taste goes into `references/taste-rules.md` in this skill (marked [user]); a fact about this pitch goes into the deck profile. Update the profile's finished-slides and devices list. Then save the toolkit change to GitHub (see the user's global CLAUDE.md).
+
+## Images from the web
+
+Standing permission (given by the user) to download logos and images for his decks; no need to ask each time. Not PDFs or documents. Respect bot-detection blocks: never work around them.
