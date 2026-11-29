@@ -463,6 +463,29 @@ Four fresh reviewers read six slides (key debate, three thesis slides, earnings 
 - **An earnings-outlook slide proves "a beat will not matter" with what beats did to the out-year estimate and the stock over the year** (three beats: next year's estimate up 6%, the year after flat, the stock up 3%), and with our number set beside "consensus plus its usual beat". An average next-day move hides one large day; show the range, not the mean.
 - **Per-slide rebuilds do not disturb reviewers** if the merged deck they read is rendered to separate files.
 
+## After he saw the first thesis section of his second deck (29 Nov 2026, evening; newest, wins over anything older) [user]
+
+He asked for the six thesis slides to be remade. These are his words and they apply to every deck.
+
+**The argument**
+- **A thesis cannot be a small miss in an out-year.** "the argument for this pitch cannot be 'oh yeah i think that they will miss by 7% in 2029'. that is not an actionable short thesis. if the only argument is about multiple contraction because that's the only thing that makes sense, then say that. the arguments need to actually make sense for a pitch and be variant and have variance explained and need to have merit." Find what the pitch is really about (here: the price paid for growth) and build on that. Fix the model to match, and accept that the target may move.
+- **The course's format for the view** (`user-examples/rubric-variant-perspective-statement.png`, `rubric-variant-support.png`): one slide states the difference against consensus as a sentence with four parts, "The street expects [driver] of [X], based on [source]. I think it is [Y], because [mechanism]. If I am right, the stock is worth [$Z], or [W%], over [A] months." The driver is one of revenue growth, operating margin, capital intensity or discount rate. X and Y are numbers. The source is how the Street got to X (sell-side or consensus estimates, guidance, price behaviour, a reverse DCF): "prove what the market believes before you claim it is wrong." Then separate support slides, each with evidence (data, KPIs, alternative assumptions, differentiated research) that shows why the market is wrong or incomplete. Most pitches have one variant perspective. "be soft about it like don't pull stuff exactly from this rubric but you should do what it says... don't be TOO on the nose." Several support arguments are expected, one per KPI.
+- **The first thesis slide carries the whole pitch.** It states the variance for the pitch as a whole, labels what each support point covers, where the Street is, how much variance I take, and says briefly why the sell side or buyers are misguided. A growth algorithm belongs there as a fuller table: what moves each KPI, how each has trended, where the Street is on each. "make the slide perfect."
+- **Each thesis must build to certainty.** "make it very clear the progression of the argument and build the argument such that by the end of the slides for that thesis it must feel like a certainty that the short is correct." The parts of a slide flow into each other and tell "a clear simple story about the stock that isn't crowded by random discrete things that are hard to tie together."
+
+**Style**
+- **Model tables in the deck's font.** "make the model go back to garamond. i don't like the arial." (This replaces his earlier "arial is chill".) Italic rows and indented rows are welcome: "it makes it look more dynamic."
+- **Fewer colours.** "stop going so insane with all the colors everywhere... the current reds and blues you picked are being overused and look like super claudey colors... just go with blue and the orange-ish yellow." Use the deck's main colour and its one accent, with tints. No bright Excel blue for inputs, no red dashed frames on every table, no green and red on every number.
+- **"My", not "Our" or the fund's name.** "refer to things as like 'My FY29 price target...' ... only use the pronoun My when referring to things it's a one person pitch."
+- **Model tables only where they earn it.** "i think you overdid it maybe a little TOO much with the excel tables. a lot of them are good and necessary but a lot of them also kind of feel like shoehorning... the earnings outlook thing has 4 random excel tables is that really necessary. it's mostly for like demo tables and back of the envelope math."
+- **The dot chart is banned.** A line chart with hollow circle markers and a value over each point: "claude uses it too much i don't like it."
+- **Operators as "(x)", "(/)", "(+)", "(-)".** "stop using weird symbols and keys that aren't on a persons keyboard. ur forgetting that one of ur goals needs to be not sounding/making slides that feel like claude. you are failing at that right now from a text perspective." No ×, ÷, ∆, ≈, arrows or en dashes anywhere on a slide.
+- **Bullets are allowed.** "dont be too afraid to just explain things with bullet points of text if it really needs to be explained that way. generally try to avoid it but sometimes it's actually a good thing and can be a good break from a bajillion graphics especially when some kind of argument isn't well explained by a graphic."
+- **"yoy" and "qoq"**, not "y/y" or "q/q".
+- **No chart with "48 little random ass boxes of text or like colored bullshit everywhere."** "it becomes impossible to read clearly since the main goal is clarity of this deck and like extremely effective story telling where it seems as if each thing follows the next and makes the arguments seem more damning." One chart, one or two marks on it at most.
+- **Less scattered.** Slides must not feel "as random and sporadically placed as they are right now."
+- **Save every general gripe to the skill and push it**, so he does not have to explain it again in a new chat.
+
 ## His answers on his final deck (newest rules; they win over anything older)
 
 He answered the open questions from his final deck. These replace any older rule above that says otherwise.

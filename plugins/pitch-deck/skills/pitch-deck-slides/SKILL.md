@@ -41,6 +41,12 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 - Do not add lead-in labels like "Our View:" (he adds those himself) and do not build right/wrong or scorecard pages unless he asks.
 - Variation on every slide; never four perfect quadrants; never a slide built only from stock PowerPoint elements.
 - Every graphic must pass: would this be in CLBT, SPHR or BLBD?
+- Keyboard characters only. "(x)", "(/)", "(+)", "(-)" for operators, as the sample model tables do. Never "×", "÷", "∆", "≈", arrows, en dashes or any symbol a person would not type.
+- "yoy" and "qoq", never "y/y" or "q/q".
+- One presenter: "My" and "I" ("My FY29E revenue", "I think"), never "Our", "We" or the fund's name, unless he says the pitch has a team.
+- Two colours and their tints: the deck's main colour and its one accent. No red and bright-blue scattered through a slide ("super claudey colors").
+- Every slide tells one story in order, each part following from the one before. No scattered, unrelated pieces.
+- A thesis is never "they miss an out-year by a few percent". It states what the Street expects, what I think, why, and what the stock is worth if I am right.
 
 ## Start of every session
 
@@ -142,6 +148,10 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 - Repeating a device because it worked or was praised once.
 - Empty space left because an element stopped early.
 - Changing little when asked to start over.
+- Line charts with hollow dot markers and a label on every point (banned outright; `user-examples/rejected-dot-line-chart.png`).
+- A chart covered in little text boxes, tags and coloured labels (`user-examples/rejected-chart-with-many-small-boxes.png`).
+- Arial (or any second font) in model tables. Model tables are in the deck's font.
+- Model tables on every corner of a slide. They are for demonstration builds and back-of-the-envelope maths.
 
 ## Quality gates (required; do not skip any)
 

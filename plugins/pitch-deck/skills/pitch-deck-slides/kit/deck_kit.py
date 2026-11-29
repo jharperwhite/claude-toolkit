@@ -785,12 +785,14 @@ def _cell_rule(tc, side, width_pt, color):
         tcPr.append(f)
 
 
-def model_table(slide, x, y, col_w, row_hs, rows, name, size=9.5, pad=0.05, font=MODEL_FONT):
+def model_table(slide, x, y, col_w, row_hs, rows, name, size=10.5, pad=0.05, font=None):
     """A native table styled as a cut from the model: one sans font, no banding, explicit row heights, text checked to fit.
     rows = list of rows; a cell is text or (text, opts). opts: b, i, color, fill, align ('l' | 'c' | 'r'), size,
     top / bottom (rule width in pt), rule (rule colour), span (merge this many cells to the right).
-    Typical use: a header row with fill and white bold text, MODEL_BLUE for our inputs, red for variances, a bold total
-    row with a top rule, then one dashed_frame over the cell that carries the point."""
+    Typical use: a header row with fill and white bold text, italic and indented rows for memo lines, a bold total row
+    with a top rule, operators written "(x)", "(/)", "(+)", "(-)", and at most one frame or tinted cell for the point.
+    Keep to the deck's two colours: no Excel blue for inputs, no red frames (his notes of 29 Nov 2026)."""
+    font = font or FONT                      # the deck's own font: he rejected Arial in model tables (29 Nov 2026)
     n_r, n_c = len(rows), len(rows[0])
     assert len(col_w) == n_c and len(row_hs) == n_r, (name, len(col_w), n_c, len(row_hs), n_r)
     gf = slide.shapes.add_table(n_r, n_c, Inches(x), Inches(y), Inches(sum(col_w)), Inches(sum(row_hs)))
