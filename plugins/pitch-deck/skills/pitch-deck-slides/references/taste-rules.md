@@ -423,6 +423,13 @@ These are the newest rules and win over anything older in this file.
 - **Plain evidence beats team opinion.** [user] A line from a 10-Q or a filing, shown as is, can carry a point by itself.
 - **Research colour theory for each deck.** [user] Make the colours complement each other, even in small ways; it is "such an underrated thing".
 
+## After the first overview slides of his second deck (29 Nov 2026; newest, wins over anything older)
+
+- **No big photo of a person as a slide's centrepiece.** [user] "don't just put an old woman with her tits out on the slide you know what i mean?" A large patient or lifestyle photo takes the room that evidence should have, and it makes the slide look bare. Product photos and logos stay small and do a job (a row label, a column head, an attribution).
+- **Overview slides should be dense, quantitative and "work showy".** [user] After two light overview slides he said they were "not so dense and not so quantitative or 'work showy'" and asked for "something more dense... a bit more density and covered-looking almost like the screenshot (but not ACTUALLY that dense)". The screenshot is `user-examples/dense-business-industry-overview-reference.png`: logos above short dashed description boxes, a range chart with brand logos as row labels, a pie, a stacked bar with a margin line, value-chain chevrons over a share flow with logos, and a volume chart, all on one page with thin even white space. Take the density, the logos and the mix of chart types. Do not copy its layout, colours or font.
+- **The bar, restated.** [user] "literally do not make a slide unless you have checked it and you are confident that it is far far better than the best of the best CLBT, BLBD, and SPHR slides combined. every slide needs to be far better than those which does not mean doing some weird bullshit that's extremely avant garde. just be tuff and make the pitch ... elite." Better means more real evidence, tighter fit and cleaner logic in the samples' own vocabulary, never a stranger graphic.
+- **Light slides are a risk at the front of the deck.** [lesson] Two reviewers rated the first, airy overview slides behind the samples. When in doubt on an overview or industry slide, show more of the work: our own data cuts, several chart types, logos, one table.
+
 ## His answers on his final deck (newest rules; they win over anything older)
 
 He answered the open questions from his final deck. These replace any older rule above that says otherwise.
