@@ -446,6 +446,23 @@ These are the newest rules and win over anything older in this file.
 - **What his own edits of the KMTS overview slides show** (`user-examples/user-edited-kmts-overview-p4.png`, `-p5.png`, `-p6-in-progress.png`; diff his file before building on it): short noun-phrase titles ("Business Overview", "Device Lifecycle & Economics", "Industry Overview", "Revenue Bridge & Conversion Rate Algorithm") over a plain-sentence subtitle; section headers bold and centred over a thin rule with nothing under them; a cross-reference arrow from a number to the slide that explains it ("To be discussed on Slide 8..."); one dark box with one big number; a sand box laid over the middle of a two-step flow to carry the key point. [from his edits]
 - **Ask before a section.** [user] Before the thesis slides he asked for a numbered list of questions that "anticipate what might frustrate me in the process of making the deck". Do this before each large section: only questions he alone can answer, each with a default.
 
+## From the first review of a thesis section built with model tables (29 Nov 2026) [review]
+
+Four fresh reviewers read six slides (key debate, three thesis slides, earnings outlook, valuation). No arithmetic was wrong; attribution, basis and repetition were.
+
+- **A broker's number we derived is not a number the broker "models".** Dividing a broker's revenue by its volumes gave a conversion path it never printed (its own text gave a slower one). Say "its model implies", and print its own stated figure in the notes. A broker figure from an old initiation carries its date.
+- **One basis per table.** A stock table that paired the base-case multiple with the blended price target, and FY growth with a rule that runs on next-twelve-month growth, could not be followed. Each table: one case, one growth definition, one date.
+- **The same fact on two slides must use one basis** (reported against ex one-time items; fully diluted against the basis of the peers beside it). When both matter, print both in one place.
+- **A "per point" closing line can hand one thesis the whole gap.** "One more per territory is $1.1mm and consensus needs 17 more" was the full variance, on a slide whose sister thesis claimed it too. End a thesis slide on the hand-off to the next one, and state the shared variance once.
+- **A header that names what the previous slide called "not in dispute" reads the wrong way.** Title the variance ("Each Territory Will Not Write 20% More"), not the agreed fact ("Growth Comes From Adding Territories").
+- **Paired-clause headers creep back in with data** ("X Rose, Y Did Not"; "X Up 78%, Y Flat"; "The Gap Is in A, Not in B"; subtitles of the form "[fact], and [fact]"). One claim per header and per subtitle.
+- **A device that works spreads to every slide within an hour.** The dark closing strip, the grey dashed takeaway, the ruled quote with one blue phrase and the red dashed frame each appeared on four or five of six slides. Plan the section's devices as a table before building: one dark block for the section; each slide's takeaway, close and quote treatment different from its neighbours.
+- **Dash colours need a key across the section:** ours in one colour, consensus or a broker in another, no frame on a plain fact. The first build framed our number in red on one slide and consensus in red on the next.
+- **"Plus and minus signs on every number" applies to model tables too.** Parentheses for negatives, green for the good ones, no plus signs.
+- **An exhibit on the wrong basis is worse than none:** a global multi-product segment set against one U.S. product; one year of state data whose earlier years said the opposite; a quote used against its own next sentence. Cut them.
+- **An earnings-outlook slide proves "a beat will not matter" with what beats did to the out-year estimate and the stock over the year** (three beats: next year's estimate up 6%, the year after flat, the stock up 3%), and with our number set beside "consensus plus its usual beat". An average next-day move hides one large day; show the range, not the mean.
+- **Per-slide rebuilds do not disturb reviewers** if the merged deck they read is rendered to separate files.
+
 ## His answers on his final deck (newest rules; they win over anything older)
 
 He answered the open questions from his final deck. These replace any older rule above that says otherwise.
