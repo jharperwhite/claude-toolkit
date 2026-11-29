@@ -128,6 +128,7 @@ These failures repeated across decks. Check for each one before showing anything
 - **A negative claim needs its scope.** "No broker models X" became "no broker note we read splits X". "No large customer has moved" became "has disclosed moving volume". "The Street's one bear" became "a Street bear". [review]
 - **"At least" must be the true lower bound.** If the range is 7.8 to 10.6, "at least 8" is false; say "at least ~8" and say what makes it a minimum. [review]
 - **Do not turn a one-time step into a run-rate.** Annualising a single reprice that customers pass on slowly, from two data points that cannot be dated, is not defensible. Count the events, show their range and one example, and give the sample size. [review]
+- **A capacity figure is not an actual.** Before a slide multiplies what one unit can do by what one unit earns, check actual use against the company's own counts. (Example: management said each rental device had "capacity for about three patients a year", but patients served divided by the fleet gave fewer than two. "One device brings in $X a year" was true only at full use.) Say "at full use" in the claim itself, or use the actual. [review]
 - **A count of events is not a count of actors.** "17 cuts" were 17 price series at 12 customers; say both. [review]
 - **An honest count shows its parts:** "13 said no, 3 said it depends, 5 yes", not "13 no, 8 other". [review]
 - **A survey number carries the question's condition** ("if they bought one") in the same sentence as the number. [review]
