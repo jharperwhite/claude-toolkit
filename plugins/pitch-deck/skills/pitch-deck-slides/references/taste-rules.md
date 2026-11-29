@@ -129,6 +129,9 @@ These failures repeated across decks. Check for each one before showing anything
 - **"At least" must be the true lower bound.** If the range is 7.8 to 10.6, "at least 8" is false; say "at least ~8" and say what makes it a minimum. [review]
 - **Do not turn a one-time step into a run-rate.** Annualising a single reprice that customers pass on slowly, from two data points that cannot be dated, is not defensible. Count the events, show their range and one example, and give the sample size. [review]
 - **A capacity figure is not an actual.** Before a slide multiplies what one unit can do by what one unit earns, check actual use against the company's own counts. (Example: management said each rental device had "capacity for about three patients a year", but patients served divided by the fleet gave fewer than two. "One device brings in $X a year" was true only at full use.) Say "at full use" in the claim itself, or use the actual. [review]
+- **A bridge step says what kind of number it is, in the claim.** A disclosed figure is plain. Our inference says so ("its numbers imply ~2.8 months"). An assumption carries its "if", with the "if" inside the bold ("**If the other 1 in 5 pay nothing**, that is $2.0k"). A remainder is called "the rest" and sized on the slide ("$9.9k less $2.0k less $5.3k"). (Example: a bridge from a list price to booked revenue drew a back-solve, an assumption and a plug as three equal solid facts; every reviewer attacked that first.) [review]
+- **A tie-out must not use the number it was backed out of.** (Example: months were backed out of a company KPI for four periods including the full year, and a sum then "reproduced" the full-year KPI. Taking the full year out of the derivation turned a circle into a check.) Say in chat when a check is still partly in-sample. [review]
+- **Management's words are not points.** "High 50s" or "low 80s" stays in words in a cell. Do not plot it at 58, and do not print arithmetic on a coded 81%. Use a round figure the reader can reproduce from the slide ("1 in 5"), and check which months the words cover before using them for a full year. [review]
 - **A count of events is not a count of actors.** "17 cuts" were 17 price series at 12 customers; say both. [review]
 - **An honest count shows its parts:** "13 said no, 3 said it depends, 5 yes", not "13 no, 8 other". [review]
 - **A survey number carries the question's condition** ("if they bought one") in the same sentence as the number. [review]
@@ -201,6 +204,7 @@ These failures repeated across decks. Check for each one before showing anything
 - **Jargon inside a quote gets a plain gloss in square brackets** ("[unit-for-unit]"). A speaker's words that need a year get it in brackets ("mid next year [2025]"). A noun the reader would misread gets a bracket ("the [research] market"). Any joining word we add goes in brackets. [review]
 - **Check who the speaker is, and what he was talking about, before a quote supports a claim.** A customer quote may come from someone who already did the thing you say they cannot do. A remark about each customer's first year is not a remark about a date. A past CEO is "its then CEO". Re-check every quote against its transcript. [review]
 - **An ellipsis must not cut the half of a quote that weakens it,** and must keep the words the conclusion leans on. A broker's qualifier stays in. A quote's opening hedge ("It seems that") and the question it answered are part of it. [review]
+- **Do not stand a bracket in for cut words when it changes the tense or the claim.** (Example: "[We are] continuing ..." replaced thirteen forward-looking words and made a forecast read as a present fact.) Open with an ellipsis and let the attribution name the question asked. [review]
 - **An attribution line describes the question asked,** not the use we make of the answer. [review]
 - **A quote's speaker and setting go in the attribution when they change how it reads** ("CEO of rival X", "on the industry's annual meeting"). [review]
 - **Two expert calls a day apart with the same background are one voice.** [review]
@@ -331,6 +335,7 @@ These failures repeated across decks. Check for each one before showing anything
 - **Every slide needs several graphics that interact, not one small idea.** "You, for every slide, are meant to come up with not just one singular little graphic idea, but rather multiple interactions of multiple graphics. Start big and build details in." Plan the slide as one large composition first (the two or three big pieces and how they feed each other), then build detail inside each piece. [user]
 - **Fewer, larger pieces.** "Multiple interactions" means a few large pieces that plainly belong together, not a dense assembly. Small text and "a million crowded elements" are "textbook Claude". [user]
 - **A page runs as a chain to a stated conclusion.** Evidence side by side with no "so what" is not enough. His note on a sample slide: the bottom right "sums up what the sell side gets wrong in a sentence... It is the slide in two sentences." [review, from his note]
+- **Evidence sits beside the step it supports.** In a bridge or any stepped chart, set each proof in the space next to its own step and tie it there with a thin stick, and make the proofs different kinds of real thing (a table we built, a filed sentence, a quote). A quote parked in a bottom row, far from the bar it backed, read as decoration; a face beside a table read as the table's icon. [review]
 - **A fact belongs in the block whose header it proves.** [review]
 - **Prove one argument several ways:** product, data and a primary-research quote, then a takeaway that sums up in a sentence or two and sets up the next slide. [user]
 - **A loose statement in an empty space feels random.** Anchor that space with something designed. [user]
@@ -373,6 +378,7 @@ These failures repeated across decks. Check for each one before showing anything
 ## 14. Overview slides
 
 - **An overview slide must not make a thesis's point for it.** "MECE with the thesis and key debate arguments." Its pieces should line up with the arguments that follow. A useful device: a column that names where in the deck each fact is argued ("Not in dispute", "Thesis 1", "Thesis 2", "Key Debate"). [user]
+- **An explaining slide must not end on our own sizing of upside.** A closing line such as "one point of X was ~$2mm of revenue" beside management's goal and a peer's level hands the thesis over before it is written. Hold it for the thesis slide, and keep management's goal labelled as management's. [review]
 - **A banner that is "not useful or MECE with anything"** should be replaced. "New can just be text... just like make it good and table about the most important MECE things." [user]
 - **An industry overview should talk about the competitive landscape in detail** (who the competitors are, how products compare, pricing gaps). [user]
 
@@ -406,6 +412,8 @@ These failures repeated across decks. Check for each one before showing anything
 
 - **Self-check before showing.** Render every slide and check it against this file, the sample pages at the same size, and the deck's own corrections. [user]
 - **Use fresh reviewer agents** with the render, the sample pages and these rules, and fix what they find before he sees the slide. A reviewer told to be hard to please always finds something; the findings on claims and clarity are worth fixing. [review]
+- **For a slide that matters, get independent concepts before building.** A blind panel (three designers from different angles plus the lead's own concept, then three judges with different lenses) ranked the lead's first layout last of four. The usual fault of the lead's own idea was the default layout: a hero, a side column and two matched tables. [review]
+- **Run a second review round after a rebuild, with fresh reviewers who have not seen the first version.** Round two still found a claim not true as stated, a bracketed quote and links that missed the bar corners. [review]
 - **Use separate reviewers for different jobs:** one reads all slides in order only for contradictions; others fact-check each claim against the sources and recompute every number. On the first deck the numbers were always right; the problems were in logic and wording. [review]
 - **Check the quotes against transcripts every round.** [review]
 - **Write every new correction down** in the deck's corrections log, in his terms, with the slide it came from, newest at the bottom, saying what it replaces. Carry general ones into this file. [user]
