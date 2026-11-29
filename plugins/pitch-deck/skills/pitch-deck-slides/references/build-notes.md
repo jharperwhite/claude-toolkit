@@ -18,7 +18,7 @@ Never show a slide you have not looked at.
 1. Save the .pptx.
 2. Render it with `kit/render.py`. On Windows this uses PowerPoint through COM (`Presentations.Open`, then `SaveAs(path, 32)` for PDF), run from the PowerShell tool. macOS: `soffice --headless --convert-to pdf deck.pptx` (LibreOffice), or PowerPoint for Mac.
 3. Turn the PDF pages into PNG (PyMuPDF, about 150 dpi) and view each image.
-4. For the truest single-slide check on Windows, export straight from PowerPoint: `Slides.Item(n).Export(path, "PNG", 2000, 1500)`. It is better than PDF then rasterise. macOS: PDF then PyMuPDF.
+4. For the truest single-slide check on Windows, export straight from PowerPoint: `Slides.Item(n).Export(path, "PNG", W, H)`, with W and H in the page's own ratio from the deck's master (for example 2000 x 1125 for a 16:9 page). It is better than PDF then rasterise. macOS: PDF then PyMuPDF.
 5. If PowerPoint refuses to open the file, the XML is invalid. See section 8.
 
 LibreOffice wraps text differently from PowerPoint, so use PowerPoint when it is installed and leave extra slack when you only have LibreOffice.
@@ -43,7 +43,7 @@ Do not rebuild or re-merge slides while a reviewer is reading the rendered PNGs.
 - **Keep a number and its unit together** with a non-breaking space ("up\u00a014%").
 - **Long row labels on charts wrap unpredictably.** Shorten the label or widen the label gutter with the manual layout. Put numbers in the title or the category label when a data label would collide with a neighbour.
 - **Type size in code.** Body text 11 to 14 pt, key statements larger, almost nothing under 9 pt. python-pptx chart defaults and the sizes Claude tends to pick are too small. Set the size on the chart font, the axis tick labels, the axis titles, the legend and every custom data label. Any one left at default renders small.
-- **Source lines:** assert their width, for example `assert text_w(SRC, 8) < 18.3` for two lines at 8 pt. Three lines of 8 pt under a slide look like small print.
+- **Source lines are one short line:** "Sources: Company Filings, Earnings Calls, Broker Research" style, a list of source names only, with no dates, bases or caveats. Assert it fits on one line (for example `assert text_w(SRC, 8) < footer_width`). Two or three lines of 8 pt under a slide look like small print.
 - **Serif f gaps.** In some serif fonts (Garamond) an f before a space leaves a wide gap in bold headers and reviewers read it as a double space. Pull the space in with about -1.1 pt of character spacing on that run, in headers only. The same pull at body size runs words together.
 - **Assert every derived height** (`assert H >= 0.36, H`). A negative height corrupts the file (section 8).
 
@@ -79,7 +79,7 @@ Do not rebuild or re-merge slides while a reviewer is reading the rendered PNGs.
 - **A sliver in a stacked column** takes its number beside the bar. Draw the label as a text box: inside when the block is at least 0.24 in tall, otherwise just right of the bar at the sliver's height in the block's own colour. Turn that series' own data labels off.
 - **Negative bars with a per-point fill render hollow** (PowerPoint inverts a negative point to white). Give each sign its own series (other value `None`), set `overlap = 100`, fill at series level, and set `invert_if_negative = False`.
 - **Clustered-column geometry:** bar width = category width / (2 - overlap/100 + gap/100), with overlap negative for a small space between the pair. Use it to place a tag over a particular bar.
-- **Cut axis on a column chart:** set the value axis minimum above zero (or clip the tall value to the axis maximum), put base labels at the inside end so they stay in view, draw labels as text when a clipped column must show its true value, add a break mark (two white 2.5 pt slanted connectors across the column), and say where the columns start in the source line.
+- **Cut axis on a column chart (only if he asks; his rule is no cut axes and no break marks):** set the value axis minimum above zero (or clip the tall value to the axis maximum), put base labels at the inside end so they stay in view, and draw labels as text when a clipped column must show its true value. The usual way round a value that dwarfs the rest is to leave it out of the chart and state it in a text box.
 - **Large bars pale, small bars dark.** In a clustered chart give the tall series a soft tint and the short series the dark colour. The page then carries less saturated colour.
 
 ### Chart forms that stay native
@@ -140,7 +140,7 @@ Do not rebuild or re-merge slides while a reviewer is reading the rendered PNGs.
 - **Number line to scale:** one thin axis, ticks every point and labels every second, a small dot at each value, a pointer up to its flag, and dimension arrows between pointers with a thin-outlined tag. Clamp flags to the page edges but keep the pointer at the true value.
 - **Ruled quote:** a 2.25 pt vertical line, the quote in a text box beside it, attribution right-aligned in italics. Put the attribution in its own right-aligned box so it sits on one baseline whatever the quote's length.
 - **Two captions side by side read as one phrase.** Use a single caption.
-- **A schematic can be to scale in one direction only.** Say which in the source line.
+- **A schematic can be to scale in one direction only.** Say which in a short caption, not in the source line.
 - **Setting an adjustment on a shape that has none** corrupts the file (an oval has no corner radius).
 
 ## 8. What corrupts a file
@@ -171,16 +171,16 @@ PowerPoint then says "the file or directory is corrupted and unreadable" and nam
 - **Assert the arithmetic that the slide prints** (a ratio, a percentage from two prices), so a changed input cannot leave a stale label.
 - **Compute printed rates from unrounded figures.** Rounding revenue growth first moved one printed price change by a point.
 - **Assert labels as well as values.** When a figure comes from one row of a sheet, assert the row's label and two known values so the basis cannot drift (`assert str(sheet["B10"].value).startswith("Ex-China")`).
-- **Rounding range of a figure built from whole-percentage disclosures:** move each disclosed share by half a point either way (`itertools.product((-0.005, 0, 0.005), repeat=3)`), print the smallest and largest result, and put that range in the source line.
-- **Rebuild the model's solver in the script** when a figure depends on an input the sheet no longer holds. A dozen lines of Python can reproduce it, checked against the sheet's own answer. (ILMN example: the write-up's 13.9% growth rate was at a 32x P/E anchor; the like-for-like figure at today's close was different.)
-- **Check that a price series is closes, not opens.** (ILMN example: a chart labelled "daily closes" held daily opens, so a day read as a 10.6% fall when the close-to-close fall was 18.6%.) Before a price chart is rebuilt or quoted, read three known dates against a history page and recompute the moves.
+- **Rounding range of a figure built from whole-percentage disclosures:** move each disclosed share by half a point either way (`itertools.product((-0.005, 0, 0.005), repeat=3)`), print the smallest and largest result, and put that range in the evidence notes and in chat (source lines carry no caveats).
+- **Rebuild the model's solver in the script** when a figure depends on an input the sheet no longer holds. A dozen lines of Python can reproduce it, checked against the sheet's own answer. (Example: a write-up's implied growth rate was solved at an old P/E anchor; the like-for-like figure at today's close was different.)
+- **Check that a price series is closes, not opens.** (Example: a chart labelled "daily closes" held daily opens, so one day read as a 10.6% fall when the close-to-close fall was 18.6%.) Before a price chart is rebuilt or quoted, read three known dates against a history page and recompute the moves.
 - **Web numbers need the page and the date in the script** (a comment or a constant), and the evidence note lists the pages.
 - **Verify quotes and facts at the source.** Search the team's own scrape or build logs for a quote's URL before calling it unverified. WebFetch can read many filing and transcript pages (short verbatim phrases only). Some sites refuse curl and headless browsers (SEC.gov did); leave those alone and use WebFetch.
 - **Reviewers get facts, not conclusions.** Give each fresh reviewer the slide's purpose, the true facts to check wording against, and what the user has already rejected. Their verdict against a named benchmark is the test; their layout advice is advisory, because the user's own notes rank higher.
 
 ## 12. Tool and shell gotchas
 
-- **Write scripts with the Write tool, never a Bash heredoc.** Slide text is full of apostrophes and quotes (Q3'26, Illumina's) and heredocs break on them, even with a quoted delimiter and especially with triple-quoted Python.
+- **Write scripts with the Write tool, never a Bash heredoc.** Slide text is full of apostrophes and quotes (27E's, the company's, "Who's Still on the Old Model?") and heredocs break on them, even with a quoted delimiter and especially with triple-quoted Python.
 - **Patch scripts are files.** A patch passed through the shell breaks on apostrophes, `\n` and Windows paths. Write the patch as a .py file with raw strings, assert each old string occurs once (`assert s.count(old) == 1`), and run it. A patch can also replace a whole block by cutting from one marker to the next (`s.index(start)` to `s.index(end, a)`).
 - **`python -I` ignores the script's folder,** so build scripts add their own folder (and the kit's) to `sys.path` first.
 - **Paths:** use forward slashes or raw strings in Python on Windows.

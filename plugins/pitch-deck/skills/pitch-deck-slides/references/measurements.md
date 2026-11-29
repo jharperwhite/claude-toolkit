@@ -10,7 +10,7 @@ Measured from the PDFs in `decks/` with pymupdf on 2026-11-11, over the main pit
 | SPHR | 13.33 x 7.5 in (16:9) | Garamond: regular 60%, bold 24%; a little Roboto in charts |
 | BLBD | 13.33 x 7.5 in (16:9) | Garamond: regular 70%, bold 22%, italic 7% |
 
-All three are 16:9. The ILMN deck is 4:3 (10 x 7.5 in), so it has the same height and three quarters of the width. Keep the point sizes below; fit by using fewer words and fewer sections, not smaller type.
+All three are 16:9. A new deck's page size comes from its own master, whatever that is. If the page is narrower than these samples, keep the point sizes below and fit by using fewer words and fewer sections, not smaller type.
 
 ## Type sizes (share of characters at each size)
 
@@ -28,7 +28,7 @@ All three are 16:9. The ILMN deck is 4:3 (10 x 7.5 in), so it has the same heigh
 
 - Text under 9 pt is 1% of CLBT, 4% of SPHR and 3% of BLBD. It is mostly source lines and chart axis numbers.
 - CLBT, the deck the user praises most for readability, sets most body text at 11 to 14 pt and key statements at 14 to 18 pt.
-- Garamond looks smaller than Arial at the same point size. If the ILMN master uses a different font, compare by eye on a render.
+- Garamond looks smaller than Arial at the same point size. If a deck's master uses a different font, compare by eye on a render.
 
 ## Words per slide
 
@@ -44,7 +44,7 @@ The spread within a deck is wide. A few slides are almost all graphic or a few l
 
 Text is black almost everywhere, with white on dark fills. Colour in text is rare and reserved for the key phrase.
 
-**SPHR (the model for the ILMN palette):**
+**SPHR:**
 - Navy `19388A`, deep navy `002060` and `0E2841`
 - Bright blue `2979FF`, mid blue `047CD4`, light blue `52B4FC`
 - Off-black `2C2C3C`, light grey `F2F2F2`
@@ -68,8 +68,8 @@ Text is black almost everywhere, with white on dark fills. Colour in text is rar
 
 Fonts: Garamond for titles and body; the divider/TOC pages and some charts use Roboto.
 
-**BLBD (blues and greens):** dark navy `0C2135`, blue `003D6B`, `215990`, `4A91D6`, pale blue `DBE9F7` and `AEDCFF`, green `066836`.
+**BLBD:** dark navy `0C2135`, blue `003D6B`, `215990`, `4A91D6`, pale blue `DBE9F7` and `AEDCFF`, green `066836`.
 
-**CLBT (neutrals worth borrowing; its orange is not used):** blue-black `111E27`, warm greys `E7E5E5` and `F2F2F2`, green `00B050`, deep red `C00000`.
+**CLBT:** an orange accent, blue-black `111E27`, warm greys `E7E5E5` and `F2F2F2`, green `00B050`, deep red `C00000`.
 
-Build the ILMN palette from the deck master first, then extend it with blues like SPHR's. Test combinations on a render; the user wants strong contrast and colours that visibly belong together.
+These hex codes record what the sample decks used. They are not a palette to copy. Each deck's palette is decided per deck: start from the deck's master, research colour theory for that company, and test combinations on a render. What carries over is how the samples use colour: mostly black on white, colour in small areas, one dark block, green for positive and red for negative, one colour for one meaning, strong contrast and colours that visibly belong together.

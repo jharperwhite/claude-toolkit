@@ -9,8 +9,7 @@ Items the user marked "FLAG" are marked **FLAG** here. They matter most.
 - **"Top thing: less is more."** (His first line, added in the final version of his notes.)
 - **Short labels on charts. "Never give long axis label or data label or bar label names on graphs."**
 - **Quarters are written "1Q26": the number, Q, the last two digits of the year. "That's law."** Never "Q1 2026", "Q126" or "Q1'26". "FY" only rarely, for example in a source line.
-- The palette for the first deck was blue, not orange; each deck's palette is in its profile.
-- The deck is 4:3. That makes a four-quadrant slide less attractive, so stay away from perfect quadrants.
+- The colour theme is chosen for each deck (the samples are orange; that is theirs, not a rule). Stay away from perfect quadrants.
 - **FLAG: design needs variation.** "I love variation. Try new things. Stop trying to be in the exact mould of anything. Don't anchor into exact colours and exact rounding levels and exact font sizes, but just freestyle and have very high variation as you go. Humans are high variation and make things work instead of working backwards, which is the number one lesson in design here."
 - A chart type or element being in a CLBT slide does not mean it has to be used. "All I want you to do is create your own novel thing that looks nice and stock-pitchy. Do not shoehorn things under any circumstances."
 - None of the sample slides use small grey italic notes for anything. "That is the enemy."
@@ -92,7 +91,7 @@ It shows another source of upside in a discrete, MECE way.
 ## CLBT: results update slides (large text)
 
 1. A random, big-text slide that does its job without being dense. Again, variation. It uses contrasting colour blocks for pop.
-2. It says where the pitch was right and where it was wrong. Be honest about assumptions.
+2. It says where the pitch was right and where it was wrong. (Since then he has said he does not want dedicated right/wrong pages unless he asks.)
 3. Another low-density slide makes one point at once: "we were right", in a text box with varied font sizes and colours inside. Green for the plus figures is always a good idea. Do not overuse the low-density slide.
 
 ## BLBD: executive summary

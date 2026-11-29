@@ -27,7 +27,7 @@ Copy this file to `.claude/deck-profile.md` in the pitch folder and fill it in f
 - Logo position; header rule; footer rule:
 - Body font (theme minor font):
 - Usable body area:
-- Source line: position, size, colour, wording style ("Source: ...")
+- Source line: position, size, colour. Wording is always short: "Sources: Company Filings, Earnings Calls" (no dates or caveats)
 
 ## Palette (theme colours)
 
@@ -41,11 +41,12 @@ Copy this file to `.claude/deck-profile.md` in the pitch folder and fill it in f
 | accent5 | | positive numbers |
 | accent6 | | negative numbers |
 
-Off-palette colours to avoid on this deck: <e.g. orange>
+How the palette was chosen (from the master's theme, or picked by him from proposed options): <...>
+Colours to avoid on this deck: <...>
 
 ## Conventions for this deck
 
-- Units: <e.g. $mm, $bn, $k; exceptions he asked for>
+- Units: always $mm, $bn, $k
 - Names and shorthand: <ticker, product names, how he writes them>
 - Numbers that must match across slides (one basis per quantity): <e.g. price per unit basis, consensus source and date>
 

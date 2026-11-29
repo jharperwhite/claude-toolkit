@@ -36,10 +36,19 @@ ROOT = None              # the master's folder, for scripts that read files next
 
 FONT = "Garamond"
 BLACK, WHITE = "000000", "FFFFFF"
-# defaults are the blue palette of the first deck; configure() replaces them with the master's theme colours
-DEEP, NAVY, MID, BRIGHT, LIGHT, PALE = "0E2841", "19388A", "047CD4", "2979FF", "52B4FC", "DCEAF7"
+# Neutral placeholders only. The real colours come from the deck: configure() reads the master's theme
+# (dk2 -> DEEP, accent1..6 -> NAVY, MID, BRIGHT, LIGHT, GREEN, RED) and derives PALE, ICE and SOFT as tints of
+# the main accent. Pass palette={...} to set any of them by hand. The names are slots, not hues: NAVY is "the
+# main accent", BRIGHT "the highlight", whatever colour the deck uses.
+DEEP, NAVY, MID, BRIGHT, LIGHT, PALE = "1F2328", "3A3F47", "5A6170", "7A8290", "A3A9B3", "E6E8EB"
 GREEN, RED, SRC_GREY = "00B050", "C00000", "404040"
-ICE, DKGREEN = "EDF4FC", "049443"
+ICE, DKGREEN = "F2F3F5", "049443"
+
+
+def tint(hex_colour, amount):
+    """Mix a colour with white: amount 0 gives the colour, 1 gives white."""
+    r, g, b = (int(hex_colour[i:i + 2], 16) for i in (0, 2, 4))
+    return "".join(f"{round(c + (255 - c) * amount):02X}" for c in (r, g, b))
 HEADER_LAYOUT, HEADER_SLIDE = "Content", 1     # the layout slides are built on; the master slide that holds a header table
 
 
@@ -78,6 +87,7 @@ def configure(master, assets=None, font=None, palette=None, layout="Content", he
                            ("LIGHT", "accent4"), ("GREEN", "accent5"), ("RED", "accent6")):
             if slot in t:
                 g[name] = t[slot]
+        g["PALE"], g["ICE"], g["SOFT"] = tint(g["NAVY"], 0.85), tint(g["NAVY"], 0.92), tint(g["NAVY"], 0.65)
     for k, v in (palette or {}).items():
         g[k] = v.upper()
     return {"master": str(MASTER), "assets": str(ASSETS), "font": FONT,
@@ -298,11 +308,11 @@ def word_count(slide):
     return n
 
 
-# ------------------------------------------------------------------ box styles (CLBT's vocabulary, in this deck's blues)
+# ------------------------------------------------------------------ box styles (CLBT's vocabulary, in this deck's palette)
 def rounded_box(slide, x, y, w, h, paras=None, fill=ICE, line=BRIGHT, line_w=1.25, dash=True, radius=0.10,
                 size=11.5, color=BLACK, align=PP_ALIGN.LEFT, anchor=MSO_ANCHOR.MIDDLE, margin=0.11,
                 space_after=0, name=None):
-    """Rounded rectangle with its text inside. Default is the tinted box with a dashed blue edge.
+    """Rounded rectangle with its text inside. Default is the tinted box with a dashed accent edge.
     fill or line may be None. radius is in inches."""
     sh = slide.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(h))
     sh.adjustments[0] = min(0.5, radius / min(w, h))
@@ -497,7 +507,7 @@ def flat_category_labels(axis, skip=None):
 
 
 # ------------------------------------------------------------------ third round (11 Nov): quieter pieces
-SOFT = "A9CFF2"          # soft blue for large bars, so the dark colour is kept for small ones
+SOFT = "C9CDD3"          # pale tint for large bars, so the dark colour is kept for small ones (set from the theme)
 
 
 def tag(slide, x, y, w, h, paras, size=10.5, align=PP_ALIGN.CENTER, line=BLACK, line_w=0.75, name=None):

@@ -35,7 +35,10 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 - "Top thing: less is more."
 - Quarters are "1Q26". "That's law."
 - No long axis, data or bar labels.
-- Never small grey italic notes. One source line only.
+- Never small grey italic notes. One short source line only ("Sources: Company Filings, Earnings Calls, Broker Research"): no dates, bases or caveats, ever.
+- Titles casual and plain. Never try to be punchy: "when you try to be punchy it sounds awful and stupid and like AI."
+- Money is always $mm and $bn ($k for thousands).
+- Do not add lead-in labels like "Our View:" (he adds those himself) and do not build right/wrong or scorecard pages unless he asks.
 - Variation on every slide; never four perfect quadrants; never a slide built only from stock PowerPoint elements.
 - Every graphic must pass: would this be in CLBT, SPHR or BLBD?
 
@@ -63,7 +66,7 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 
 ## The anchors
 
-- **Colour and texture from SPHR:** clean high-pop logos used generously, no fear of green and red for changes.
+- **Colour and texture from SPHR:** clean high-pop logos used generously, no fear of green and red for changes. **The colour theme is decided per deck**, not fixed by this skill: read it from the deck's master theme; if the deck has none or the user has not chosen, research colour theory and propose two or three palettes (a dark base, one or two accents, a pale tint, green and red for changes) with a one-line reason each, and let him pick. Record the choice in the deck profile.
 - **Design from CLBT first, with BLBD and SPHR close behind:** flow, invented graphics, brutalist tables, big readable type, contrast blocks used once.
 - **Density about the samples' own level:** roughly 180 to 240 words on a typical content slide, carried by graphics and boxes, not paragraphs.
 - **Images from the internet:** the user has given standing permission to download logos and product images for his decks. Prefer press kits, official product pages and Wikimedia Commons; convert to PNG; check for white boxes and outdated marks; save them in the pitch's dated assets folder; leave a labelled placeholder when a good one cannot be found.
@@ -79,7 +82,7 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 
 **Variation is the first rule.** No two sections of a slide alike, no two slides sharing a skeleton. Vary box types and colours. Let one slide be dense and the next a single large graphic.
 
-**Flow, not quadrants.** A 4:3 page makes four equal quadrants look worse. Prefer a flow down one side with something striking on the other, sections of unequal size, and parts that cross into each other (a table row that runs into the sentence that concludes from it, a brace that ties a chart to its meaning).
+**Flow, not quadrants.** Four equal quadrants look like a template. Prefer a flow down one side with something striking on the other, sections of unequal size, and parts that cross into each other (a table row that runs into the sentence that concludes from it, a brace that ties a chart to its meaning).
 
 **Build graphics from normal charts and the company's real things.** A normal chart made rich with small overlays, or a bespoke arrangement of real things (product images, logos, a table with one metric column). Never an abstract diagram whose encoding has to be explained.
 
@@ -99,7 +102,7 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 
 **Real images:** logos, product photos, document crops with the key fact framed, faces beside quotes. Each kind sparingly.
 
-**Simple, confident writing:** like a clear textbook for a bright 13-year-old. Good enough to read aloud, clear enough for a judge who stops listening and just reads. His finance shorthand is welcome in headers and labels (ILMN-style tickers, ~, $1mm, mgmt, y/y, HSD, rev/Gb).
+**Simple, confident writing:** like a clear textbook for a bright 13-year-old. Good enough to read aloud, clear enough for a judge who stops listening and just reads. His finance shorthand is welcome in headers and labels (tickers, ~, $1mm, $2bn, mgmt, y/y, HSD, 27E).
 
 **Prove one argument several ways:** product, data and a primary-research quote, then a takeaway that sums up and sets up the next slide.
 
@@ -109,7 +112,7 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 
 **Quotes** that prove something, key phrases in the accent colour, a face for management.
 
-**Honesty:** say where the pitch was right and where it was wrong. For a short, do not be positive by reflex. Put the strongest counter-fact on the slide once, in one sentence.
+**Accuracy:** every claim true and defensible. For a short, do not be positive by reflex. He does not want dedicated right/wrong pages.
 
 **Placeholders:** for anything you cannot make well, a grey box saying what goes there and what argument it makes.
 
