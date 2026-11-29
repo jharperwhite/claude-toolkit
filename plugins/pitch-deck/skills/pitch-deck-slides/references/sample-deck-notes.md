@@ -1,12 +1,15 @@
 # The user's notes on the sample decks
 
-These are the user's own notes, tidied for spelling and grouped by slide. Their words are kept where possible. The original, with each slide image next to its notes, is `user-notes-original.pdf`; look at the images there or in `decks/`. Slides are named by deck and content, because the notes do not give page numbers.
+These are the user's own notes, tidied for spelling and grouped by slide. Their words are kept where possible. The original, with each slide image next to its notes, is `samples/user-notes-on-sample-decks.pdf` (his final version, 28 Nov 2026, 19 pages); look at the images there or in `samples/`. Slides are named by deck and content, because the notes do not give page numbers.
 
 Items the user marked "FLAG" are marked **FLAG** here. They matter most.
 
 ## General notes
 
-- The palette is blue, not orange.
+- **"Top thing: less is more."** (His first line, added in the final version of his notes.)
+- **Short labels on charts. "Never give long axis label or data label or bar label names on graphs."**
+- **Quarters are written "1Q26": the number, Q, the last two digits of the year. "That's law."** Never "Q1 2026", "Q126" or "Q1'26". "FY" only rarely, for example in a source line.
+- The palette for the first deck was blue, not orange; each deck's palette is in its profile.
 - The deck is 4:3. That makes a four-quadrant slide less attractive, so stay away from perfect quadrants.
 - **FLAG: design needs variation.** "I love variation. Try new things. Stop trying to be in the exact mould of anything. Don't anchor into exact colours and exact rounding levels and exact font sizes, but just freestyle and have very high variation as you go. Humans are high variation and make things work instead of working backwards, which is the number one lesson in design here."
 - A chart type or element being in a CLBT slide does not mean it has to be used. "All I want you to do is create your own novel thing that looks nice and stock-pitchy. Do not shoehorn things under any circumstances."
@@ -135,3 +138,20 @@ It shows another source of upside in a discrete, MECE way.
 ## Excel snapshot tables
 
 - Well-coloured little tables that come straight from Excel are "always so sick".
+
+## A dense deck from another team (not Garamond, not by the sample decks' author)
+
+He added screenshots of slides from a different, very high-density deck (a short on a mattress company). "They are still useful screenshots as the graphics employed are quite nice even though the slides are extremely high density." Take the structure and creativity, not the colours, fonts or density: "this doesn't mean I want you necessarily using these colors or fonts, it's more so a structural choice kind of thing and general creativity."
+
+Slide one:
+- All the space is used, with a little white space spread evenly across the slide.
+- The bottom left uses an uncommon chart (a curved, arm-like graph with a rounded-corner rectangle round the top). "It's creative and uncommon in slides... strays away from the usual PowerPoint slop that just spams a bunch of bar charts which I hate (don't spam a bunch of bar charts ever)."
+- **"You do not ever ever ever ever want slides that are just elements you can pull from PowerPoint; that's how slides end up looking Claudey."** Adequate spacing, normal human wording and creative, not cookie-cutter use of images is best.
+
+Slide two:
+- The bottom left shows who has gone bankrupt with no unnecessary text.
+- **"Unnecessary text is the worst"**: Claude makes text "super cramped and spammy sounding with hella numbers and semicolons and just incoherent blabber that's not ever worth knowing. You have to pick your battles with text and commit to it if you're gonna explain something." Detail the presenter can give out loud does not need to be on the slide.
+- It shows a company in distress with a line straight from a 10-Q: "it's not even a team opinion, it's just calm and clear evidence right there in front of me", in a purple box for contrast.
+- An advertising-spend chart shows a **mix shift** between upper- and lower-funnel spend, "such a clean way of explaining things".
+- The consensus view is clear: logos, and the right quotes.
+

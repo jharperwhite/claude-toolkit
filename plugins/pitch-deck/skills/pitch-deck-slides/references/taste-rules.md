@@ -410,3 +410,25 @@ These failures repeated across decks. Check for each one before showing anything
 - **Check the quotes against transcripts every round.** [review]
 - **Write every new correction down** in the deck's corrections log, in his terms, with the slide it came from, newest at the bottom, saying what it replaces. Carry general ones into this file. [user]
 - **After each round, list in chat** each placeholder and what it needs, each estimate, anything unchecked, and anything left for him to decide. [user]
+
+## Added from his final notes on the sample decks (28 Nov 2026)
+
+These are the newest rules and win over anything older in this file.
+
+- **"Top thing: less is more."** [user] Cut before adding. Fewer, larger elements; fewer words.
+- **Quarters are "1Q26". "That's law."** [user] Number, Q, last two digits of the year, in every title, label, table and sentence on a slide (replaces the "Q3'26" style used on the first deck). "FY" only rarely, as in a source line; write years as "2027" or "27E" elsewhere.
+- **No long axis, data or bar labels.** [user] Labels are one to three words or a number. Put the explanation in the chart title or caption.
+- **Never build a slide only from stock PowerPoint elements.** [user] "That's how slides end up looking Claudey." Use creative, uncommon chart forms where they explain better (a mix-shift chart, a curved or arc chart), real images and documents, and human wording.
+- **Pick your battles with text.** [user] No cramped sentences with numbers and semicolons. If something is worth explaining, commit to explaining it plainly; if the presenter can say it, leave it off.
+- **Plain evidence beats team opinion.** [user] A line from a 10-Q or a filing, shown as is, can carry a point by itself.
+- **Research colour theory for each deck.** [user] Make the colours complement each other, even in small ways; it is "such an underrated thing".
+
+## Open questions from his final deck (ask him once; do not decide alone)
+
+His final slides differ from some older rules here. Until he answers, follow his final slides (see `gold-examples/gold-examples.md`, "What he changed from Claude's drafts"):
+- Source lines: he shortened every one to "Sources: ..." with no dates or caveats. Where should caveats go now?
+- Titles: he retitled in a casual voice ("Never Ending Price Cuts", "Who's Still on the 6000?"), against the older ban on punchy headers.
+- Lead-ins: he uses "Our View:" style labels.
+- Units: his own new slides use "$1.15M" and "$31.3B", against the "mm"/"bn" rule.
+- Honesty pages: he cut the right/wrong and scorecard pages from the final deck.
+

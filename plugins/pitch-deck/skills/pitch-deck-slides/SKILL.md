@@ -13,18 +13,31 @@ This skill carries the user's taste to every pitch. What belongs to one pitch (i
 
 In this skill (read them; they are the user's taste):
 - `references/sample-deck-notes.md`: the user's own notes on what makes each sample slide good. **Read it in full before the first slide of a session.**
-- `references/samples/`: the three sample decks (CLBT, SPHR, BLBD) as PDF, and `user-notes-original.pdf` (his notes beside the slide images). Render pages to PNG with PyMuPDF and look at them; do not rely on extracted text.
+- `references/samples/`: the three sample decks (CLBT, SPHR, BLBD) as PDF, and `user-notes-on-sample-decks.pdf` (his final notes beside each slide image, including a section on a dense deck from another team). Render pages to PNG with PyMuPDF and look at them; do not rely on extracted text.
 - `references/taste-rules.md`: every general correction he has given, by topic. **Read it before building.** It wins over anything older in this file when they conflict.
 - `references/measurements.md`: type sizes, colours and words per slide measured from the samples.
 - `references/build-notes.md`: python-pptx, rendering and data lessons.
 - `references/user-examples/`: a slide he rebuilt himself (the best evidence of a finished slide) and graphics he rejected.
-- `references/gold-examples/`: 17 finished slides from his first deck that he judged excellent, with `gold-examples.md` on what each does and why it works. Learn the method, never copy a device.
+- `references/gold-examples/`: `final/` holds 30 slides from his finished first deck (his own edits of Claude's drafts, the best evidence of his taste); `claude-drafts/` holds Claude's earlier versions. `gold-examples.md` says what each final slide does and, most important, **what he changed from Claude's drafts and the lessons from those edits**. Read that section before building. Learn the method, never copy a device.
 - `references/review-prompts.md`: ready-made prompts for the design reviewer, the fact-checker and the section contradiction read.
 - `references/deck-profile-template.md`: the template for a new pitch's profile.
 - `kit/deck_kit.py`: shared slide helpers (text measuring, charts, tables, boxes, tags, braces, logos). `kit/render.py`: renders slides to PNG and merges one-slide files, on Windows or macOS.
 
 In each pitch folder:
 - `.claude/deck-profile.md`: that deck's spec, palette, finished slides and the devices each uses, that pitch's own corrections, and where its model, evidence and outputs live.
+
+## Where the reference material is
+
+Everything the skill needs ships inside it: the three sample decks, his notes PDF, the taste rules and the gold examples, under this skill's `references/` folder. Do not ask the user to copy them into a project. Also check the project folder for extra or newer references (a `samples/`, `reference-decks/` or `examples/` folder, or PDFs of other pitch decks he drops in): use them as well, prefer a newer copy of his notes if one is there, and offer to save new material into the skill (then push it).
+
+## The top rules (his own words; read before anything else)
+
+- "Top thing: less is more."
+- Quarters are "1Q26". "That's law."
+- No long axis, data or bar labels.
+- Never small grey italic notes. One source line only.
+- Variation on every slide; never four perfect quadrants; never a slide built only from stock PowerPoint elements.
+- Every graphic must pass: would this be in CLBT, SPHR or BLBD?
 
 ## Start of every session
 
