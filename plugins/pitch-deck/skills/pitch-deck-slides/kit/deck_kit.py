@@ -756,3 +756,86 @@ def tighten_f_gaps(slide, header=-110, title=-200, subtitle=-60):
             amount = title if sh.placeholder_format.idx == 0 else subtitle
             for p in sh.text_frame.paragraphs:
                 _tighten_paragraph(p._p, amount)
+
+
+# ------------------------------------------------------------------ tables that look like a cut from the Excel model
+MODEL_FONT = "Arial"
+MODEL_BLUE = "0000FF"         # the modelling convention: blue for typed inputs
+_MODEL_FONTS = {}
+
+
+def font_w(text, size, family=MODEL_FONT, bold=False, italic=False):
+    """Width in inches of one line in any installed family (text_w measures the deck's own font only)."""
+    from PIL import ImageFont
+    key = (family, bold, italic)
+    if key not in _MODEL_FONTS:
+        _MODEL_FONTS[key] = ImageFont.truetype(font_file(family, bold, italic), 200)
+    return _MODEL_FONTS[key].getlength(text) / 200 * size / 72
+
+
+def _cell_rule(tc, side, width_pt, color):
+    tcPr = tc.get_or_add_tcPr()
+    for old in tcPr.findall(qn("a:" + side)):
+        tcPr.remove(old)
+    ln = etree.SubElement(tcPr, qn("a:" + side))
+    ln.set("w", str(int(width_pt * 12700)))
+    etree.SubElement(etree.SubElement(ln, qn("a:solidFill")), qn("a:srgbClr")).set("val", color)
+    for f in [c for c in tcPr if c.tag in (qn("a:solidFill"), qn("a:noFill"))]:      # a fill must come after the borders
+        tcPr.remove(f)
+        tcPr.append(f)
+
+
+def model_table(slide, x, y, col_w, row_hs, rows, name, size=9.5, pad=0.05, font=MODEL_FONT):
+    """A native table styled as a cut from the model: one sans font, no banding, explicit row heights, text checked to fit.
+    rows = list of rows; a cell is text or (text, opts). opts: b, i, color, fill, align ('l' | 'c' | 'r'), size,
+    top / bottom (rule width in pt), rule (rule colour), span (merge this many cells to the right).
+    Typical use: a header row with fill and white bold text, MODEL_BLUE for our inputs, red for variances, a bold total
+    row with a top rule, then one dashed_frame over the cell that carries the point."""
+    n_r, n_c = len(rows), len(rows[0])
+    assert len(col_w) == n_c and len(row_hs) == n_r, (name, len(col_w), n_c, len(row_hs), n_r)
+    gf = slide.shapes.add_table(n_r, n_c, Inches(x), Inches(y), Inches(sum(col_w)), Inches(sum(row_hs)))
+    gf.name = name
+    tb = gf.table
+    tb.first_row = False
+    tb.horz_banding = False
+    gf._element.find(".//" + qn("a:tableStyleId")).text = "{2D5ABB26-0587-4C30-8999-92F81FD0307C}"
+    for j, w in enumerate(col_w):
+        tb.columns[j].width = Inches(w)
+    for i, row in enumerate(rows):
+        assert len(row) == n_c, (name, i, len(row))
+        tb.rows[i].height = Inches(row_hs[i])
+        for j, cd in enumerate(row):
+            text, o = (cd, {}) if isinstance(cd, str) else cd
+            cell = tb.cell(i, j)
+            span = o.get("span", 1)
+            if span > 1:
+                cell.merge(tb.cell(i, j + span - 1))
+            cell.margin_left = cell.margin_right = Inches(pad)
+            cell.margin_top = cell.margin_bottom = Inches(0.0)
+            cell.vertical_anchor = MSO_ANCHOR.MIDDLE
+            p = cell.text_frame.paragraphs[0]
+            p.alignment = {"l": PP_ALIGN.LEFT, "c": PP_ALIGN.CENTER, "r": PP_ALIGN.RIGHT}[o.get("align", "l" if j == 0 else "c")]
+            sz = o.get("size", size)
+            if text:
+                r = p.add_run()
+                r.text = text
+                f = r.font
+                f.name = font
+                f.size = Pt(sz)
+                f.bold = o.get("b", False)
+                f.italic = o.get("i", False)
+                f.color.rgb = rgb(o.get("color", BLACK))
+                need = font_w(text, sz, font, o.get("b", False), o.get("i", False)) + 2 * pad
+                have = sum(col_w[j:j + span])
+                assert need <= have + 0.005, f"{name}: '{text}' needs {need:.2f} in, column {j} has {have:.2f}"
+            for old in p._p.findall(qn("a:endParaRPr")):
+                p._p.remove(old)
+            etree.SubElement(p._p, qn("a:endParaRPr")).set("sz", str(int(sz * 100)))        # stops empty cells growing the row
+            if o.get("fill"):
+                cell.fill.solid()
+                cell.fill.fore_color.rgb = rgb(o["fill"])
+            for side, key in (("lnT", "top"), ("lnB", "bottom")):
+                if o.get(key):
+                    _cell_rule(cell._tc, side, o[key], o.get("rule", BLACK))
+    assert all(h >= size * 1.22 / 72 for h in row_hs), (name, "a row is shorter than its text")
+    return gf

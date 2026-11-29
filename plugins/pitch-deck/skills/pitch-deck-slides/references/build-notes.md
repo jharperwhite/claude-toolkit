@@ -71,6 +71,11 @@ Do not rebuild or re-merge slides while a reviewer is reading the rendered PNGs.
 - **Log axis:** add `c:logBase val="10"` inside the axis `c:scaling`.
 - **Clear a chart background.** To show a tint, band or picture behind a chart, draw that first, add the chart, then give the chart area and the plot area no fill (explicit `c:spPr` with `a:noFill`, inserted straight after `c:chart` for the chart space).
 
+- **Overlays without a calibration render.** With `set_plot_layout` fixing the inner plot rectangle, the value axis hidden and its scale set, bar centres are `x0 + (i + 0.5) * w / n`, bar width is `pitch / (1 + gap / 100)` (for two series, `pitch / (2 + gap / 100 - overlap / 100)`), and a value sits at `y0 + h * (1 - v / vmax)`. Draw value labels, category labels, tags and guide lines from those and turn the chart's own labels off. A scan of the first build's render matched to 0.01 in, so one scan per new chart shape is enough.
+- **A negative bar renders hollow** when points have their own fills. Add `<c:invertIfNegative val="0"/>` to each `c:dPt` (insert at index 1) as well as on the series.
+- **Bars and a line on different scales:** keep the native column chart and draw the line as connectors and small ovals in the upper band of the same plot rectangle, with its own value labels. Name the two series in a narrow column at the left of the plot rather than inside the bars (white text across bar gaps disappears).
+- **A scatter with labelled points is easier by hand:** two axis lines, pale grid lines, ovals at computed positions, a per-point label offset table, and an arrow between two states. Label offsets need one look at the render; clusters collide.
+
 ### Number formats
 
 - **Drop the minus sign and hide zeros** with `"0;0;"` (positive; negative without sign; zero blank). Useful for a diverging count chart where cuts are a negative series.
@@ -112,6 +117,8 @@ Do not rebuild or re-merge slides while a reviewer is reading the rendered PNGs.
 - **A pale fill on one cell** can be a borderless rectangle drawn before the table at the cell's position, since the table has no fill and the tint shows through.
 - **A note under one row** (a gap, a share) is an empty table row with a text box laid over it, indented, so the grid is kept.
 - **A small table lined up under part of a larger one** (same column centres) reads as its continuation. Give the concluding row a pale fill, a larger size, and put the arrow and tag between its two values.
+- **A table that looks like a cut from the model:** `kit.model_table` (added 29 Nov 2026). Arial 9.5 to 10 on a 13.3 in page, a filled header row with white bold text, `kit.MODEL_BLUE` for our inputs, red for variances, a bold total row with a top rule, no banding, then one `kit.dashed_frame` over the cell or row that carries the point. It checks every cell's text against its column width (`kit.font_w`) and sets the end-of-paragraph size so rows keep their height. An empty spacer row cannot be thinner than the font; put a top rule on the next row instead. `span` merges a label across columns (a long total label over an empty neighbour).
+- **Read forecast numbers from the model, not from notes.** One helper that opens the workbook with `openpyxl` in `data_only` mode and returns a cached cell (`M(sheet, cell)`), plus asserts on every rounded figure the slide prints, catches a re-based model before a stale number reaches a slide (9.45x printed as 9.4x; 243.47 as 244).
 - **Rich text in cells:** use the same run helper as for text boxes.
 - **Logo in a cell:** centre a picture on the cell's computed rectangle.
 - **Shapes instead of a table** (dashed column dividers, italic body the table will not give cleanly) is acceptable for tables. Charts never get this exemption. For a shape table with bars from zero: set column x positions once, draw the head row and a rule, then per row a name, a thin bar whose width is value over full scale, the value after the bar, and other columns as centred text. Insert a pale band behind the concluding row first so it sits under the text.
@@ -190,6 +197,8 @@ PowerPoint then says "the file or directory is corrupted and unreadable" and nam
 
 - **Write scripts with the Write tool, never a Bash heredoc.** Slide text is full of apostrophes and quotes (27E's, the company's, "Who's Still on the Old Model?") and heredocs break on them, even with a quoted delimiter and especially with triple-quoted Python.
 - **Patch scripts are files.** A patch passed through the shell breaks on apostrophes, `\n` and Windows paths. Write the patch as a .py file with raw strings, assert each old string occurs once (`assert s.count(old) == 1`), and run it. A patch can also replace a whole block by cutting from one marker to the next (`s.index(start)` to `s.index(end, a)`).
+- **Editing a model in place through Excel from PowerShell:** set cell values with `$cell.GetType().InvokeMember("Value2", [Reflection.BindingFlags]::SetProperty, $null, $cell, @(,$v))`. Plain `$cell.Value2 = $v` throws a cast error once a string and a number have both been assigned in the session. Trial the whole edit on a scratch copy without saving, read the outputs back to JSON, then run the same script on the real file after a backup, and diff formulas, inputs and styles against the backup with `openpyxl` (read only).
+- **Scenario models paste their case outputs.** If a tearsheet holds one pasted number per case, cycle the case switch, recalculate, read the live cells and re-paste every case, then set the switch back.
 - **`python -I` ignores the script's folder,** so build scripts add their own folder (and the kit's) to `sys.path` first.
 - **Paths:** use forward slashes or raw strings in Python on Windows.
 - **Keep a scratch folder** for helper scripts, bisect copies and contact sheets, separate from the deliverables.
