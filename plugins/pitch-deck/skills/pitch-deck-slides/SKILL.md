@@ -17,6 +17,7 @@ In this skill (read them; they are the user's taste):
 - `references/taste-rules.md`: every general correction he has given, by topic. **Read it before building.** It wins over anything older in this file when they conflict.
 - `references/measurements.md`: type sizes, colours and words per slide measured from the samples.
 - `references/build-notes.md`: python-pptx, rendering and data lessons.
+- `references/llm-tics.md`: his table of LLM tics, with his examples. **Check every line of slide text against it before showing a slide.**
 - `references/user-examples/`: a slide he rebuilt himself (the best evidence of a finished slide) and graphics he rejected.
 - `references/gold-examples/`: `final/` holds 30 slides from his finished first deck (his own edits of Claude's drafts, the best evidence of his taste); `claude-drafts/` holds Claude's earlier versions. `gold-examples.md` says what each final slide does and, most important, **what he changed from Claude's drafts and the lessons from those edits**. Read that section before building. Learn the method, never copy a device.
 - `references/review-prompts.md`: ready-made prompts for the design reviewer, the fact-checker and the section contradiction read.
@@ -51,6 +52,13 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 - Clear does not mean short: explain in full, in a normal person's sentences.
 - No exhibit may contradict the pitch.
 - Ship fast: about 45 minutes for a redo, one look yourself, no rounds of reviewers unless he asks.
+- Never a bold quip followed by its explanation, in any box, bullet or takeaway. It is his number one tic. Write the way a person explains things.
+- Numbers go in tables and charts. Sentences carry the logic and say "higher" or "lower".
+- Chart value labels are real data labels and keys are real legends, not text boxes.
+- Tables come from the model and stay editable in the slide.
+- "~" for approximately. Parentheses, not commas, in labels: "Revenue (Street)".
+- Red is FF0000. Text a little larger than feels necessary.
+- A quote is set large as a quotation, with its speaker, next to what it supports.
 - Every slide tells one story in order, each part following from the one before. No scattered, unrelated pieces.
 - A thesis is never "they miss an out-year by a few percent". It states what the Street expects, what I think, why, and what the stock is worth if I am right.
 
@@ -163,6 +171,10 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 - Every slide in one skeleton and one pair of colours ("table spam and random bar chart spam").
 - Loose lines of text floating between elements.
 - Hours of checking before he sees anything.
+- Numbered circles on everything; a note under every table that repeats its numbers in a sentence.
+- A header bar over every block; small text in tinted boxes; slides that are all rectangles.
+- A good quote buried at small size inside a takeaway box.
+- Phrases such as "comes in at", "the Street needs", "takes $Xmm off", "what the price pays for".
 
 ## Quality gates
 

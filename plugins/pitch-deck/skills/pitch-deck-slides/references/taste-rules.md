@@ -489,6 +489,36 @@ Four fresh reviewers read six slides (key debate, three thesis slides, earnings 
 - **An earnings-outlook slide proves "a beat will not matter" with what beats did to the out-year estimate and the stock over the year** (three beats: next year's estimate up 6%, the year after flat, the stock up 3%), and with our number set beside "consensus plus its usual beat". An average next-day move hides one large day; show the range, not the mean.
 - **Per-slide rebuilds do not disturb reviewers** if the merged deck they read is rendered to separate files.
 
+## After the fourth thesis build, the first with tables pasted from the model (29 Nov 2026, night; newest, wins over anything older) [user]
+
+"better overall i think." Then a long list. His words where quoted.
+
+**Charts**
+- **Value labels are real data labels, and keys are real legends**, not text boxes laid over the chart. "always do this unless it makes the formatting genuinely atrocious."
+- **Forecast bars can be drawn lighter with a dashed outline.** "when things are expected or in the future, sometimes it looks nice to make that thing filled slightly more transparent and like have a dotted line around the border... use that conservatively."
+- **Red is a hard red**, FF0000 or very close. "i don't like ur soft baby red."
+- **More rounded rectangles in the mix**, as CLBT has. The build was "very rectangley".
+
+**Tables**
+- **Tables must be editable in the slide** and still be the model's own (or identical to it). A picture he cannot edit is not good enough.
+- **Style the Excel side builds harder**: indents, font colours, font sizes, column widths that fit, a light fill behind the Street or the Mine columns. "refer to APPF for inspiration strongly here."
+- **Fewer tables**, and fewer header bars over things (`user-examples/too-many-header-bars-and-boxes.png`).
+- **Numbered circles only when one table holds several separate points.** For one point, box it and talk about it beside or under it. When used, the circle sits on the corner of its frame (`user-examples/preferred-numbered-circles-in-frame-corners.png`) with a larger number. Arrows and other pointers are welcome. "don't take everything i say extremely literally and just spam it a million times."
+
+**Words** (see `references/llm-tics.md`, which holds his table of tics)
+- **Type slightly larger everywhere.** Small text in a tinted box "looks like claude".
+- **Less text, simpler graphics.** "the deck is a little bit too text heavy... words should be used to explain qualitative stuff that's like a logical connection... leave the numbers to graphs."
+- **Argue, do not describe.** Thesis titles and the text under them should make the case, "without being blippy". He adds: take this softly.
+- **A good quote looks like a quote**: large, set as a quotation with its speaker, and tied to the exhibit it supports. Never buried in a grey takeaway box (`user-examples/rejected-bold-quip-takeaway-box-with-buried-quote.png`).
+- **Never a bold quip followed by its explanation.** His number one tic.
+- **"~" for approximately**; parentheses, not commas, in labels ("Revenue (Street)").
+- **Talk the method up**: "alt data scrape" and the like. "stop being so afraid to make the pitch sound extremely good and clean and persuasive."
+
+**Argument**
+- **Say what the stock is priced on.** For a loss-making company it is out-year revenue times EV/revenue; EPS and a DCF do not apply. The thesis must say that what happens in the next eight or so quarters makes the Street cut its long-term estimates, and that the cut is what derates the stock.
+- **Do not sit above the Street in a year you are short.** He ordered the near year moved below consensus and a reason found.
+- **About four thesis slides.** One thesis can run over two slides under the same title.
+
 ## After the remade thesis section (29 Nov 2026, late; newest, wins over anything older) [user]
 
 He called the remade section "a terrible job" in both look and argument, and said the business and industry overview slides had been better. These are his words. Where they differ from the section below (written the same evening), these win.
