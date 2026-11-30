@@ -502,6 +502,12 @@ Four fresh reviewers read six slides (key debate, three thesis slides, earnings 
 - The delta against the Street should read cleanly across the years: a clear, steady widening, not zero, zero, then a jump.
 - His own formatting of that table is in `user-examples/user-excel-growth-algo-table-format.png`: KPI rows bold with "(x)" and "(=)" operators, "% yoy" rows italic in black, Street columns on a light grey fill, Mine columns in a thin box, each delta row in a dotted box with a pale yellow fill on the Mine cells and red bracketed negatives, quarters then FY columns. It is a reference for what looks clean, not a template to repeat on every table.
 
+**The key debate as an anchored table (his reference: a BRBR deck, `user-examples/reference-anchored-table-*.png`).**
+- "one element is anchored (the table at the top) but transitioning between slides only changes stuff on top of the anchor element and it's explained underneath." The same table sits in the same place on several slides in a row. Each slide lights one block (a dashed frame and a numbered circle) and fades the rest under a see-through white sheet; the last slide shows all of it. The notes beside the table are the same on every slide and fade with their block.
+- Under the lit block, put the other side's own words: an equity-research quote with the broker's logo and a mgmt quote with a face. "include all the stuff u can to hammer down our view vs their view for the important KPIs."
+- The table should run all the way down to a share price ("a full bridge all the way down that gets to a price target").
+- A reverse DCF is appendix material; he does not want it in the key debate.
+
 **Slides were too empty.**
 - "there is almost nothing on the slides it's just like too weak and there isn't enough stuff on them." Fill the page with evidence: more quotes, a clear explanation of the method, the data work shown off. "you did data scrapes, showcase them in a nice way like CLBT, SPHR and BLBD did ... be creative."
 - Explain methodology the way SPHR does ("just copy the way that SPHR does it").
