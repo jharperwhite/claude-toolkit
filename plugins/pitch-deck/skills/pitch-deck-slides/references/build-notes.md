@@ -202,6 +202,16 @@ PowerPoint then says "the file or directory is corrupted and unreadable" and nam
 
 - **Merge with PowerPoint, not python-pptx.** Copy one .pptx, open it through COM, and call `Slides.InsertFromFile(path, index)`. Charts, pictures and the master survive. macOS: PowerPoint for Mac scripting, or keep the deck as one file and add slides by script instead of merging.
 - **Per-slide scripts and one merge.** Each slide has its own build script and .pptx; a script rebuilds them, merges them, and exports each page. This keeps a fix to one slide cheap.
+- **`InsertFromFile` takes multi-slide decks too,** so a section that already holds pasted pictures can be merged whole.
+
+## 10a. Model sheets and company-deck pages as pictures (appendix)
+
+- **Model sheets:** the slide script leaves an unfilled rectangle named `PIC|<key>` and writes a JSON spec `[{key, tab, range, hide_cols, hide_rows}]`. `kit/paste_pictures.ps1 -pptx -model -spec` opens the model read-only, hides the listed columns and rows, copies each range as a vector picture (`CopyPicture(2, -4147)`, `PasteSpecial(2)`), fits it inside the rectangle (aspect kept, centred across, top aligned) and puts the hidden rows back. Nothing is saved to the model.
+- **If the model is open in his Excel,** copy the saved file to the scratch folder and paste from the copy; say in chat that the pictures show the last saved state.
+- **Wide quarterly sheets** go on two slides: label column to the last forecast quarter, then the label column again with the first block hidden (`hide_cols: ["C:R"]`). **Long sheets** are cut by hiding row blocks, keeping the header rows.
+- **Small tabs several to a slide:** `kit/sheet_geometry.ps1` (range `"used"`) gives each tab's used range and size in points; size each rectangle to the range's own shape and stack them in two columns.
+- **Company-deck pages:** render the PDF page with PyMuPDF at about 170 dpi, place it about 8.4 in wide with a thin grey outline, and put the notes in the remaining column. Alternate the picture left and right from slide to slide.
+- **A red mark inside a document crop** is recoloured to the deck's blue with PIL before use (he has banned red frames).
 
 ## 11. Data hygiene
 

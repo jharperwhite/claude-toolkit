@@ -489,6 +489,17 @@ Four fresh reviewers read six slides (key debate, three thesis slides, earnings 
 - **An earnings-outlook slide proves "a beat will not matter" with what beats did to the out-year estimate and the stock over the year** (three beats: next year's estimate up 6%, the year after flat, the stock up 3%), and with our number set beside "consensus plus its usual beat". An average next-day move hides one large day; show the range, not the mean.
 - **Per-slide rebuilds do not disturb reviewers** if the merged deck they read is rendered to separate files.
 
+## A full appendix for a pitch (30 Nov 2026; his request; adds to section 16) [user]
+
+His words: "make like a good bit of appendix slides (maybe not like 60 but like less than that) ... some tuff ass plentiful messy appendix slides (really try to emulate CLBT)". No reviewer agents on appendix looks.
+
+- **What goes in:** "company presentation SS stuff, cool graphs the company disclosed, random interesting findings, potential explainers that can be moved to during the presentation". A page of the company's own deck as a large screenshot, with what mgmt shows and what he would add beside it, counts as a graph the company disclosed.
+- **Every data pull gets a slide, including the ones that did not work:** "make sure to discuss all the little scrapes you did and maybe comment on why they aren't that helpful". One small native chart, what was pulled, what it showed, why it is of limited use, and one overview slide that sorts the pulls (used in the thesis, context, did not work).
+- **The whole model is in the appendix:** "u need to have screenshots of the full model in the appendix (like ALL sheets)". Every tab, side builds included; wide sheets cut in two by columns, long ones by rows, small tabs several to a slide.
+- **Keep it MECE with the appendix slides he already has** (ask for or read his list first), and never add a second slide on a topic he has covered (he named the reverse DCF).
+- **Titles follow his convention:** "Appendix - Topic", then one plain sentence as the subtitle.
+- Twelve bar charts in a row read as lazy even in an appendix: mix lines with markers, horizontal bars and columns. [review of my own first pass]
+
 ## A full-slide chart, his correction (30 Nov 2026; newest, wins over the section below) [user]
 
 - He rejected the first full-slide chart (`user-examples/rejected-bloated-bubbly-chart.png`): "it looks too bloated and not like tuff or quanty or tuff finance. the colors are just so kiddish looking ... elements look bloated and huge and suffocating. use dotted lines and smaller text ... not all bubbly and consulty." Large coloured dots, a thick arrow, a tinted box, 21 pt statements and zone titles on one chart is too much.
