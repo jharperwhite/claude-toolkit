@@ -446,6 +446,32 @@ These are the newest rules and win over anything older in this file.
 - **What his own edits of the KMTS overview slides show** (`user-examples/user-edited-kmts-overview-p4.png`, `-p5.png`, `-p6-in-progress.png`; diff his file before building on it): short noun-phrase titles ("Business Overview", "Device Lifecycle & Economics", "Industry Overview", "Revenue Bridge & Conversion Rate Algorithm") over a plain-sentence subtitle; section headers bold and centred over a thin rule with nothing under them; a cross-reference arrow from a number to the slide that explains it ("To be discussed on Slide 8..."); one dark box with one big number; a sand box laid over the middle of a two-step flow to carry the key point. [from his edits]
 - **Ask before a section.** [user] Before the thesis slides he asked for a numbered list of questions that "anticipate what might frustrate me in the process of making the deck". Do this before each large section: only questions he alone can answer, each with a default.
 
+## From the review of a valuation-short section in the variant-view format (29 Nov 2026) [review]
+
+Three fresh reviewers read six slides (a variant view, three supports, valuation, earnings outlook). No arithmetic was wrong. What they found applies to any pitch.
+
+- **Give the proof to whatever carries the price gap.** Three slides proved a 5% revenue gap and one chart carried a 29% price gap that came from the multiple. If the downside is the multiple, the multiple gets a support slide of its own: the rate peers are paid, the same rate applied to both views, and what happened to peers.
+- **Show that the Street's own target uses your rule.** Applying the peer rate to the Street's growth reproduced the broker's target multiple. That turns "my rule" into "the disagreement is the growth, not the rate", and it is the strongest line in a valuation short.
+- **Two supports must not each claim the whole gap.** One slide said the Street needs 17% more volume, the next said it needs the conversion rate at 60%. Each held the other line at my number. Carry one measure through the supports (here revenue per territory) and state each line's share of it.
+- **Do not print a Street number the Street does not publish.** Consensus was a revenue line; the "Street" territory column was my forecast. Print the shared assumption once across both columns and say whose it is.
+- **A falsifier must test the right period.** "I am wrong if a territory writes 215" used a level the Street needed a year later. State the test as a rate against the last reported year.
+- **"Never" and "at most" claims get checked against every year on record.** "Revenue has never outgrown territories by more than 5 points" left out the one year that broke it.
+- **A revision claim starts before the event, not at the trough.** "Consensus moved from $244mm to $272mm since July" hid that it was $269mm in June.
+- **An estimate count needs its screen.** "5 estimates" came from an earlier note of mine and nowhere else. Cut what cannot be traced.
+- **A number divided out of a broker's table is "its table implies", and the broker's own text goes beside it.** When the two disagree, that is the point to make.
+- **"Stopped reporting" needs the exact scope.** Management kept the annual figure and said the quarterly one rose. Say "no longer given each quarter".
+- **An average is not a marginal.** "Every territory added loses $0.75mm" divided all SG&A by the territory count.
+- **A bold clause that opens every bullet is the lead-in pattern even with no colon.** Write the sentence plainly and put the bold on a fact inside it.
+- **Keep one headline price.** The first slide led with the base case and the valuation slide with the weighted target. Pick one and put the other in a table.
+- **End the section on what would prove the view wrong.** A four-row table (date, what comes out, what I expect, I am wrong if) replaced a dotted timeline and reads as work, not decoration.
+- **When a value label and a reference line collide, drop the line** and say the number in the sentence under the chart.
+- **A table can carry its own bars.** Rectangles drawn to one scale in the last column of a cases table, with one dashed line for today's price, gave a slide of tables a graphic that was not another column chart.
+- **Say how wrong the rule can be before the trade loses.** One break-even line under the walk ("for my base case to be worth today's price the stock would need 6.5x, or 0.28x per point of growth; it gets 0.21x today") answers the judge who attacks the rule.
+- **Do not charge the Street with a year you agree with.** My number matched consensus for the first forecast year, and the slides still listed that year against the Street. Name the one year where the views part.
+- **Two slides must not describe the bet differently.** The first slide said the bet was the multiple; the support slide showed the rate was common ground and the growth was the bet. Use the wording the numbers support on both.
+- **A cases table must reproduce its own prices**, or say what differs by case (here each case had its own cash and share count).
+- **Put the falsifier on the measure the deck argues with.** The test used a volume figure that appeared nowhere else; it now uses revenue per territory, the measure on every support slide, as a yearly rate.
+
 ## From the first review of a thesis section built with model tables (29 Nov 2026) [review]
 
 Four fresh reviewers read six slides (key debate, three thesis slides, earnings outlook, valuation). No arithmetic was wrong; attribution, basis and repetition were.

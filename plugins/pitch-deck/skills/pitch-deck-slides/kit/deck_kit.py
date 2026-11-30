@@ -788,7 +788,9 @@ def _cell_rule(tc, side, width_pt, color):
 def model_table(slide, x, y, col_w, row_hs, rows, name, size=10.5, pad=0.05, font=None):
     """A native table styled as a cut from the model: one sans font, no banding, explicit row heights, text checked to fit.
     rows = list of rows; a cell is text or (text, opts). opts: b, i, color, fill, align ('l' | 'c' | 'r'), size,
-    top / bottom (rule width in pt), rule (rule colour), span (merge this many cells to the right).
+    top / bottom (rule width in pt), rule (rule colour), span (merge this many cells to the right), indent (inches added
+    to the left margin, for sub-rows), wrap (lines a commentary cell may take; the row must be tall enough).
+    The text may also be a list of runs [(text, {b, i, color}) | text] that inherit the cell's options.
     Typical use: a header row with fill and white bold text, italic and indented rows for memo lines, a bold total row
     with a top rule, operators written "(x)", "(/)", "(+)", "(-)", and at most one frame or tinted cell for the point.
     Keep to the deck's two colours: no Excel blue for inputs, no red frames (his notes of 29 Nov 2026)."""
@@ -807,29 +809,39 @@ def model_table(slide, x, y, col_w, row_hs, rows, name, size=10.5, pad=0.05, fon
         assert len(row) == n_c, (name, i, len(row))
         tb.rows[i].height = Inches(row_hs[i])
         for j, cd in enumerate(row):
-            text, o = (cd, {}) if isinstance(cd, str) else cd
+            text, o = (cd, {}) if isinstance(cd, (str, list)) else cd
             cell = tb.cell(i, j)
             span = o.get("span", 1)
             if span > 1:
                 cell.merge(tb.cell(i, j + span - 1))
-            cell.margin_left = cell.margin_right = Inches(pad)
+            ind = o.get("indent", 0)
+            cell.margin_left = Inches(pad + ind)
+            cell.margin_right = Inches(pad)
             cell.margin_top = cell.margin_bottom = Inches(0.0)
             cell.vertical_anchor = MSO_ANCHOR.MIDDLE
             p = cell.text_frame.paragraphs[0]
             p.alignment = {"l": PP_ALIGN.LEFT, "c": PP_ALIGN.CENTER, "r": PP_ALIGN.RIGHT}[o.get("align", "l" if j == 0 else "c")]
             sz = o.get("size", size)
             if text:
-                r = p.add_run()
-                r.text = text
-                f = r.font
-                f.name = font
-                f.size = Pt(sz)
-                f.bold = o.get("b", False)
-                f.italic = o.get("i", False)
-                f.color.rgb = rgb(o.get("color", BLACK))
-                need = font_w(text, sz, font, o.get("b", False), o.get("i", False)) + 2 * pad
+                runs = [(text, {})] if isinstance(text, str) else [(r_, {}) if isinstance(r_, str) else r_ for r_ in text]
+                need = 2 * pad + ind
+                for rt, ro in runs:
+                    r = p.add_run()
+                    r.text = rt
+                    f = r.font
+                    f.name = font
+                    f.size = Pt(sz)
+                    f.bold = ro.get("b", o.get("b", False))
+                    f.italic = ro.get("i", o.get("i", False))
+                    f.color.rgb = rgb(ro.get("color", o.get("color", BLACK)))
+                    need += font_w(rt, sz, font, f.bold, f.italic)
                 have = sum(col_w[j:j + span])
-                assert need <= have + 0.005, f"{name}: '{text}' needs {need:.2f} in, column {j} has {have:.2f}"
+                if o.get("wrap"):
+                    n_lines = -(-(need - 2 * pad - ind) // ((have - 2 * pad - ind) * 0.97))
+                    assert n_lines <= o["wrap"], f"{name}: '{runs[0][0][:40]}' needs {int(n_lines)} lines, {o['wrap']} allowed"
+                    assert row_hs[i] >= o["wrap"] * sz * 1.2 / 72, (name, i, "row too short for its lines")
+                else:
+                    assert need <= have + 0.005, f"{name}: '{runs[0][0]}' needs {need:.2f} in, column {j} has {have:.2f}"
             for old in p._p.findall(qn("a:endParaRPr")):
                 p._p.remove(old)
             etree.SubElement(p._p, qn("a:endParaRPr")).set("sz", str(int(sz * 100)))        # stops empty cells growing the row
@@ -841,3 +853,33 @@ def model_table(slide, x, y, col_w, row_hs, rows, name, size=10.5, pad=0.05, fon
                     _cell_rule(cell._tc, side, o[key], o.get("rule", BLACK))
     assert all(h >= size * 1.22 / 72 for h in row_hs), (name, "a row is shorter than its text")
     return gf
+
+
+# ------------------------------------------------------------------ his wording rules, as a check to run before saving
+NOT_ON_A_KEYBOARD = "\u00d7\u00f7\u2206\u2248\u2192\u2190\u2191\u2193\u2013\u2014\u2026\u2022\u2265\u2264\u00b1"
+
+
+def check_house_rules(slide, one_presenter=True, banned_words=()):
+    """Assert the slide's own words follow his rules (29 Nov 2026): keyboard characters only (operators are written
+    "(x)", "(/)", "(+)", "(-)"), "yoy" and "qoq" not "y/y" and "q/q", and, for a one-person pitch, no "our" or "we".
+    Text that contains a quotation mark is someone else's words and is skipped, as is any shape named "Quote...".
+    banned_words: extra lower-case strings for this deck (the fund's name, a retired label)."""
+    for sh in slide.shapes:
+        texts = []
+        if sh.has_text_frame:
+            texts.append(sh.text_frame.text)
+        if getattr(sh, "has_table", False) and sh.has_table:
+            for r in sh.table.rows:
+                for c in r.cells:
+                    texts.append(c.text_frame.text)
+        for t_ in texts:
+            for ch in NOT_ON_A_KEYBOARD:
+                assert ch not in t_, (sh.name, "character not on a keyboard", ch, t_[:60])
+            if sh.name.startswith("Quote") or '"' in t_:
+                continue
+            low = " " + t_.lower().replace("\n", " ") + " "
+            for w in ("y/y", "q/q") + tuple(banned_words):
+                assert w not in low, (sh.name, w, t_[:60])
+            if one_presenter:
+                for w in (" our ", " we ", " us ", " we're ", " we've "):
+                    assert w not in low, (sh.name, w.strip(), t_[:60])
