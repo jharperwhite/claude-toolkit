@@ -489,7 +489,35 @@ Four fresh reviewers read six slides (key debate, three thesis slides, earnings 
 - **An earnings-outlook slide proves "a beat will not matter" with what beats did to the out-year estimate and the stock over the year** (three beats: next year's estimate up 6%, the year after flat, the stock up 3%), and with our number set beside "consensus plus its usual beat". An average next-day move hides one large day; show the range, not the mean.
 - **Per-slide rebuilds do not disturb reviewers** if the merged deck they read is rendered to separate files.
 
-## After the fifth thesis build, the first with embedded Excel tables (29 Nov 2026, late night; newest, wins over anything older) [user]
+## After the sixth thesis build (30 Nov 2026; newest, wins over anything older) [user]
+
+**Text lives inside its box.**
+- "put the text in the colored box itself." A box and its words are one shape with the text in the shape's own text frame, never a text box laid over a rectangle. He moves and edits the box as one object.
+- A quote: the words left-aligned, the speaker on the last line right-aligned in italics after a hyphen. For equity research the broker's logo sits in that speaker line in place of its name ("- [logo], Sep 2026"). His version: `user-examples/user-quote-box-text-inside-logo-in-speaker-line.png`.
+- Leave air between the lowest box and the footer rule. He moved my boxes up himself.
+- "center text in its box more than u do right now", and "make sure that the text is big enough to not look stupid" (13 pt or more in a box).
+
+**Less loose text, more shapes.**
+- "have less hanging text in places, put things in nice shapes. think about CLBT." The sentence that reads a chart or a table goes in a rounded box under it, centred. A dark box with white text and one accent phrase carries the slide's hardest point, once per slide at most.
+- Numbered circles only where one table holds several separate points. For a table with one point, "just put a stylized box of text underneath" (`user-examples/rejected-numbered-circles-on-single-point-tables.png`).
+- "you need to use the table headers when appropriate": a chart's title is the master's header element (bold centred text over a rule), in title case, not a loose bold line (`user-examples/user-chart-titles-as-header-bars.png`).
+
+**Colour.**
+- "no more red for the boxes." Dashed frames are blue. Red is for negative numbers and the one phrase that states the variance ("I take variance here." in bold red, underlined).
+- On the key debate he made circle 1 grey (no variance) and the others blue. Everywhere else a numbered circle is orange/amber. "make the whole deck's colors more consistent" (`user-examples/user-key-debate-colours-blue-frames.png`).
+
+**Writing (hard rules).**
+- "always use smart quotes ... across the whole deck": curly quotes and apostrophes in every text, table labels included. (Replaces "keyboard characters only" for quotes and apostrophes.)
+- "stop using 'against' like 'against street revenue' that's a permanent tic". Use "vs." or recast. The same for "ends 18% below the Street's": "just sounds claudey".
+- Subtitles and sentences in an analyst's normal voice, like the sample decks: one full sentence, few numbers. He rejected "Revenue per rep was flat in FY26A. The Street has it up ~11% a year to FY30E, and I have ~4%": "just be a normal person and write sentences that are normal and not a billion numbers. stop ... trying to be like auraful and simple when it's just weird." Say "consensus implies", "I model", "I am in line with consensus".
+
+**Model tables.**
+- "indent things properly": operator rows such as "(x) Months Worn" sit one step in, and sub-rows ("% yoy", "pts chg.") one step in from their parent. Check every label column before pasting. A grouped-sheet edit of his had left stray labels and indents on other tabs; look for that.
+
+**Key debate context slide.**
+- Before the first key debate slide he wants "Key Debate: Context": "extremely simple bare bones", three rows, one per part of the revenue formula, each explained plainly with an example, "without charts or trends to keep things MECE". Visually like CLBT's product overview (tinted rounded boxes, dashed dividers, a lead sentence with the key phrases in colour).
+
+## After the fifth thesis build, the first with embedded Excel tables (29 Nov 2026, late night) [user]
 
 **The argument must be MECE.**
 - "how is thesis one about how revenue is too high...? isn't that thesis 2 as well? isn't the argument about breaking down KPIs and then explaining variance on each of those fronts? ... i want MECE." Each thesis takes one KPI of the growth algorithm and argues the variance on that KPI only. A thesis title that restates the whole conclusion ("revenue is too high") overlaps every other thesis and is wrong.

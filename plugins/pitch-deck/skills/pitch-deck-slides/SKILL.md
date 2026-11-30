@@ -161,6 +161,10 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 - Shoehorning: a sample slide's layout refilled with new content.
 - Repeating a device because it worked or was praised once.
 - Empty space left because an element stopped early.
+- Text boxes laid over a rectangle: the words go inside the shape.
+- Straight quotes and apostrophes; the word "against" for a comparison; subtitles packed with numbers.
+- Red frames and red numbered circles; numbered circles on a table that makes one point.
+- Loose sentences under charts where a rounded box would hold them; chart titles that are not the master's header.
 - Grey italic text anywhere, tables included.
 - A chart drawn from PowerPoint shapes instead of a real chart.
 - Pale rounded rectangles with a big dark number ("textbook claude slides").
