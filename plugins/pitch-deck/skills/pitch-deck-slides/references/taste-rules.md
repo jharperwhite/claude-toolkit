@@ -489,7 +489,23 @@ Four fresh reviewers read six slides (key debate, three thesis slides, earnings 
 - **An earnings-outlook slide proves "a beat will not matter" with what beats did to the out-year estimate and the stock over the year** (three beats: next year's estimate up 6%, the year after flat, the stock up 3%), and with our number set beside "consensus plus its usual beat". An average next-day move hides one large day; show the range, not the mean.
 - **Per-slide rebuilds do not disturb reviewers** if the merged deck they read is rendered to separate files.
 
-## After the sixth thesis build (30 Nov 2026; newest, wins over anything older) [user]
+## After the seventh thesis build (30 Nov 2026, later; newest, wins over anything older) [user]
+
+**Do not answer one note by using one device everywhere.**
+- He had asked for less loose text and more shapes. I put every sentence in a pale rounded rectangle. His reply: "you spammed the rounded rectangles too hard. FIND VARIETY!!! look at CLBT and SPHR ... represent text in a large way and don't be a robotic retard about it!" The slide is in `user-examples/rejected-rounded-rectangles-on-everything.png`.
+- Give each kind of statement its own form, and let no slide use one form more than twice:
+  - the sentence that reads a chart or a table: large (14 to 15 pt), centred, no box, the key phrase in colour (CLBT sets its conclusions this way);
+  - the slide's hardest point: one dark bar with an accent phrase, at most one a slide;
+  - broker and expert quotes: the dashed tinted box; a mgmt quote with a face: no box at all (his own edit); several dated statements by one speaker: a timeline down a line with dots;
+  - method steps: bracket-numbered plain text, "[1] ... [2] ..." (SPHR);
+  - a method's closing note, or the read of a single-point table: a square-cornered box with a thin outline (SPHR's conclusion box);
+  - points tied to numbered frames on a table: the number, then large plain text, no box.
+- "represent text in a large way": when there is room, make the words bigger before adding a shape around them.
+
+**His edits to my file are his decisions. Keep them.**
+- Before rebuilding a deck he has opened, diff his copy with what the script wrote (shape by shape: position, text, font size, fill, line) and carry every change into the script, or take his slide as it stands. This time: on the context slide he centred and enlarged the lead sentence, renamed "FY26A Example" to "Example", deleted the dark formula bar and added a small outlined "(=) Total Revenue" box under the three KPI boxes (`user-examples/user-edited-key-debate-context.png`); he made the numbers in the circles 16 pt; he removed the box around a mgmt quote that has a face; he ended one line with "!".
+
+## After the sixth thesis build (30 Nov 2026) [user]
 
 **Text lives inside its box.**
 - "put the text in the colored box itself." A box and its words are one shape with the text in the shape's own text frame, never a text box laid over a rectangle. He moves and edits the box as one object.
