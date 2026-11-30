@@ -161,6 +161,11 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 - Shoehorning: a sample slide's layout refilled with new content.
 - Repeating a device because it worked or was praised once.
 - Empty space left because an element stopped early.
+- Grey italic text anywhere, tables included.
+- A chart drawn from PowerPoint shapes instead of a real chart.
+- Pale rounded rectangles with a big dark number ("textbook claude slides").
+- Thesis arguments that overlap (not MECE), or a thesis that only explains how the stock is valued.
+- Slides with too little on them.
 - Changing little when asked to start over.
 - Line charts with hollow dot markers and a label on every point (banned outright; `user-examples/rejected-dot-line-chart.png`).
 - A chart covered in little text boxes, tags and coloured labels (`user-examples/rejected-chart-with-many-small-boxes.png`).

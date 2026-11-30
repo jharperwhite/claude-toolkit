@@ -489,6 +489,31 @@ Four fresh reviewers read six slides (key debate, three thesis slides, earnings 
 - **An earnings-outlook slide proves "a beat will not matter" with what beats did to the out-year estimate and the stock over the year** (three beats: next year's estimate up 6%, the year after flat, the stock up 3%), and with our number set beside "consensus plus its usual beat". An average next-day move hides one large day; show the range, not the mean.
 - **Per-slide rebuilds do not disturb reviewers** if the merged deck they read is rendered to separate files.
 
+## After the fifth thesis build, the first with embedded Excel tables (29 Nov 2026, late night; newest, wins over anything older) [user]
+
+**The argument must be MECE.**
+- "how is thesis one about how revenue is too high...? isn't that thesis 2 as well? isn't the argument about breaking down KPIs and then explaining variance on each of those fronts? ... i want MECE." Each thesis takes one KPI of the growth algorithm and argues the variance on that KPI only. A thesis title that restates the whole conclusion ("revenue is too high") overlaps every other thesis and is wrong.
+- How the stock is valued is not a thesis. "do not explain that in thesis 1 because that isn't a thesis argument." It is context for the key debate (for example: the stock trades on long-term revenue times an EV/revenue multiple). A thesis is an argument for why his number differs from the Street's.
+- When he is not variant on a KPI, say so on its own slide at the end ("why I am not variant on ...").
+- Think about the organisation of the arguments "from a very broad and holistic perspective" before any slide: which KPIs, which is which thesis, what is context, what goes last.
+
+**Key debate slide.**
+- The growth algorithm as one table (Street and Mine side by side, a "delta vs Street" row under each KPI and a cumulative delta under revenue), with short commentary beside each boxed KPI that only says where the variance is and which thesis argues it ("I take variance here, that's Thesis 1"). It can run over several slides that show one KPI at a time.
+- The delta against the Street should read cleanly across the years: a clear, steady widening, not zero, zero, then a jump.
+- His own formatting of that table is in `user-examples/user-excel-growth-algo-table-format.png`: KPI rows bold with "(x)" and "(=)" operators, "% yoy" rows italic in black, Street columns on a light grey fill, Mine columns in a thin box, each delta row in a dotted box with a pale yellow fill on the Mine cells and red bracketed negatives, quarters then FY columns. It is a reference for what looks clean, not a template to repeat on every table.
+
+**Slides were too empty.**
+- "there is almost nothing on the slides it's just like too weak and there isn't enough stuff on them." Fill the page with evidence: more quotes, a clear explanation of the method, the data work shown off. "you did data scrapes, showcase them in a nice way like CLBT, SPHR and BLBD did ... be creative."
+- Explain methodology the way SPHR does ("just copy the way that SPHR does it").
+- Not a table on every slide. When a slide has a table, the rest of the space must still be full.
+
+**Hard rules from this round.**
+- "no more weird grey italicized text ever (this includes inside of tables)."
+- "don't make a graph out of shapes in powerpoint... always actually make the graph." Bars, columns and lines are native charts, every time.
+- Use as few pale rounded rectangles with dark text as possible (the big-number stat box: `user-examples/rejected-pale-rounded-stat-boxes.png`). "that's textbook claude slides."
+- Do not prefix side-build tab names in the model with "SB". Name the tab after what it holds.
+- Builds in the model must feed each other: one build's output is the next build's input, not a second copy of the number.
+
 ## After the fourth thesis build, the first with tables pasted from the model (29 Nov 2026, night; newest, wins over anything older) [user]
 
 "better overall i think." Then a long list. His words where quoted.
