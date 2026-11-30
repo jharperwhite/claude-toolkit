@@ -489,6 +489,15 @@ Four fresh reviewers read six slides (key debate, three thesis slides, earnings 
 - **An earnings-outlook slide proves "a beat will not matter" with what beats did to the out-year estimate and the stock over the year** (three beats: next year's estimate up 6%, the year after flat, the stock up 3%), and with our number set beside "consensus plus its usual beat". An average next-day move hides one large day; show the range, not the mean.
 - **Per-slide rebuilds do not disturb reviewers** if the merged deck they read is rendered to separate files.
 
+## A full-slide chart, his correction (30 Nov 2026; newest, wins over the section below) [user]
+
+- He rejected the first full-slide chart (`user-examples/rejected-bloated-bubbly-chart.png`): "it looks too bloated and not like tuff or quanty or tuff finance. the colors are just so kiddish looking ... elements look bloated and huge and suffocating. use dotted lines and smaller text ... not all bubbly and consulty." Large coloured dots, a thick arrow, a tinted box, 21 pt statements and zone titles on one chart is too much.
+- "use company logos instead of dots, that looks cleaner." A peer chart places each company's logo on its data point; the subject company's logo sits in a thin outlined box. His reference is CLBT's competitor map (`user-examples/reference-logo-map-thin-axes-dotted-lines.png`): thin dark axes, small axis titles, dotted guide lines in a light accent, logos, almost no other text. "less is more but really."
+- "use proper NTM vs LTM dynamics": every multiple on a chart is on one basis (all forward or all trailing), the subject's included. Say which.
+- "exclude companies that really sit outside this": state a peer rule (size, growth) and drop what fails it, so the chart is not stretched by outliers.
+- What worked on the second try: a native scatter with invisible peer markers and logos (1.15 in wide at most) on the points; one thin dotted amber curve with a small arrowhead for the subject's path; two small hollow circles for its future multiples, a thin red arrow between them; 11 pt labels on each; two or three 12 pt sentences in the empty corner; no fills, no numbered circles, no legend.
+- Logos: take each from the company's own site. Where the site only serves a white logo for a dark header, set it in one dark colour (the company's own, sampled from another of its files, or the deck's dark base).
+
 ## A full-slide chart that argues a re-rate (30 Nov 2026; his request) [user]
 
 - He asked for the multiple re-rate argued on "a giant graph that takes up a whole slide ... super creative ... doesn't look cluttered ... clear and makes the rerate argument very clear and it's well explained", comparing peers and margin.

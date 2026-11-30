@@ -161,6 +161,7 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 - Shoehorning: a sample slide's layout refilled with new content.
 - Repeating a device because it worked or was praised once.
 - Empty space left because an element stopped early.
+- A bloated chart: big coloured dots, thick arrows, tinted boxes and large statements together ("bubbly and consulty"); dots where logos would do; multiples on mixed bases.
 - A bar chart where a table, two panels or large numbers would say it; valuation cases on a risks or catalyst slide.
 - A reward-to-risk ratio far above 3x, or a short that still makes money in its bull case.
 - One device on everything (every sentence in a rounded rectangle): each kind of statement gets its own form.
