@@ -489,6 +489,12 @@ Four fresh reviewers read six slides (key debate, three thesis slides, earnings 
 - **An earnings-outlook slide proves "a beat will not matter" with what beats did to the out-year estimate and the stock over the year** (three beats: next year's estimate up 6%, the year after flat, the stock up 3%), and with our number set beside "consensus plus its usual beat". An average next-day move hides one large day; show the range, not the mean.
 - **Per-slide rebuilds do not disturb reviewers** if the merged deck they read is rendered to separate files.
 
+## A full-slide chart that argues a re-rate (30 Nov 2026; his request) [user]
+
+- He asked for the multiple re-rate argued on "a giant graph that takes up a whole slide ... super creative ... doesn't look cluttered ... clear and makes the rerate argument very clear and it's well explained", comparing peers and margin.
+- What was built: one native scatter filling the slide, gross margin across and EV/Revenue up, dot colour for growth above or under 25%. The peers with gross margins under 75% sit in one tinted dashed box (placed behind the chart); the company is a large amber dot above the box with a curved amber arrow into it, ending on a ring for my weighted multiple; a hollow diamond marks the broker's target multiple above the box. The empty top-left of the plot carries the claim in 21 pt ("No peer with a gross margin under 75% trades above 6.1x") with two plain sentences under it; the right zone carries one line on what a high margin earns. No numbered circles: every label sits on the thing it describes.
+- Lessons: pick the axes that spread the points and make the claim visible as empty space; put the claim in that empty space, large; label directly; keep the peer table for an appendix slide; choose the framing in which every statement on the slide is true for the whole peer set (here, a margin ceiling held for all seven low-margin peers where a growth line did not).
+
 ## Upside/Downside slide, his correction (30 Nov 2026; newest, wins over the section below) [user]
 
 - I built the first version as a near-copy of BRBR's returns page, bridged to the base case. His reply: "do it from a blended perspective and not just one case ... i need the final px target to be the like 21 dollar ... that's weighted that's the whole point of weighing things." Any bridge, walk or return figure on a slide ends on the weighted price target, never on one case.
