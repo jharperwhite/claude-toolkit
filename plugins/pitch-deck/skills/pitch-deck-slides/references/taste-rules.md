@@ -489,6 +489,13 @@ Four fresh reviewers read six slides (key debate, three thesis slides, earnings 
 - **An earnings-outlook slide proves "a beat will not matter" with what beats did to the out-year estimate and the stock over the year** (three beats: next year's estimate up 6%, the year after flat, the stock up 3%), and with our number set beside "consensus plus its usual beat". An average next-day move hides one large day; show the range, not the mean.
 - **Per-slide rebuilds do not disturb reviewers** if the merged deck they read is rendered to separate files.
 
+## Upside/Downside slide (30 Nov 2026; his request and the course rubric) [user]
+
+- The rubric (`user-examples/rubric-upside-downside.png`): link the valuation assumptions to the variant view with numbers ("consensus models in 12% EBIT margins, you model 16%"), say that the return is unlocked because of the variant view, give one simple clean table or illustration, and keep the Excel snapshot for the appendix.
+- He asked for "a little bridge waterfall thing that shows where downside comes from (each thesis argument and the split there, like BRBR did)". The reference is `user-examples/reference-returns-page-with-bridge.png`: a small consensus-vs-mine table at the top left, "Scenario Returns Analysis" at the top right (a coloured strip per case with its return, one centred sentence under each), and a waterfall across the bottom from today's price to the base case with a dashed frame round the steps that are the thesis. A waterfall he asked for is not one of the bar charts he is tired of; it is still the only chart on the slide.
+- The steps must add up in the model: one tab holds the table, the returns by case and the bridge, with a check cell at zero. Call the end of the bridge the base case share price when the price target is a weighted figure, so the slide does not show two targets.
+- A spaced slash in a title breaks his label rule: "Upside/Downside".
+
 ## His notes on the first summary slides (30 Nov 2026; newest, wins over anything older) [user]
 
 - **The cases must be believable.** "make it so the pitch doesn't make money even in the 'bull' scenario" and "aim for like a 2-3-ish R/R - 10x is retarded ... use the tearsheet for this stuff." A short has to lose money in its bull and blowout cases, and the weighted reward to risk should land near 2x to 3x. Fix it in the model's own case table (the Tearsheet), not in a side calculation, and keep one definition of R/R everywhere. An R/R far above 3x means the up cases are too timid; say so before showing it.
