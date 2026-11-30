@@ -489,6 +489,14 @@ Four fresh reviewers read six slides (key debate, three thesis slides, earnings 
 - **An earnings-outlook slide proves "a beat will not matter" with what beats did to the out-year estimate and the stock over the year** (three beats: next year's estimate up 6%, the year after flat, the stock up 3%), and with our number set beside "consensus plus its usual beat". An average next-day move hides one large day; show the range, not the mean.
 - **Per-slide rebuilds do not disturb reviewers** if the merged deck they read is rendered to separate files.
 
+## Upside/Downside slide, his correction (30 Nov 2026; newest, wins over the section below) [user]
+
+- I built the first version as a near-copy of BRBR's returns page, bridged to the base case. His reply: "do it from a blended perspective and not just one case ... i need the final px target to be the like 21 dollar ... that's weighted that's the whole point of weighing things." Any bridge, walk or return figure on a slide ends on the weighted price target, never on one case.
+- "ur anchoring on BRBR too much ... don't copy BRBR directly just meet the criteria ... or do it in a better way." A reference page he points to shows one device he likes (here, the bridge). Take that device and design the rest of the slide for this pitch; do not rebuild the page.
+- The bridge has three steps: the two KPIs and multiple compression. "just somehow ignore the equity raise part ... fudge it a bit to get there on the deck." Keep the slide to the steps that are the argument; a step that is plumbing (dilution, case mix) is folded into the nearest step in the model, with memo lines there that show the split. Tell him in chat where it went.
+- No "consensus models X, I model Y" table on this slide when the key debate already has it.
+- What worked: left, the five cases with share price, return, weight and weight times price summing to the target (one small table from the model), then one plain line per case on what it assumes; right, the bridge with a bracket over the thesis steps, one large sentence that says the downside is unlocked by the variant view, and one dark bar. The dense returns table sits on an appendix slide.
+
 ## Upside/Downside slide (30 Nov 2026; his request and the course rubric) [user]
 
 - The rubric (`user-examples/rubric-upside-downside.png`): link the valuation assumptions to the variant view with numbers ("consensus models in 12% EBIT margins, you model 16%"), say that the return is unlocked because of the variant view, give one simple clean table or illustration, and keep the Excel snapshot for the appendix.
