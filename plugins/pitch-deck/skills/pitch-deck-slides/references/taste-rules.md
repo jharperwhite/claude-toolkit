@@ -508,6 +508,14 @@ Four fresh reviewers read six slides (key debate, three thesis slides, earnings 
 - The table should run all the way down to a share price ("a full bridge all the way down that gets to a price target").
 - A reverse DCF is appendix material; he does not want it in the key debate.
 
+**Quotes under the key debate table (his notes on the sixth build, 30 Nov 2026).**
+- He liked the Street's words beside mgmt's words, but the first version (a rule down the left, small italics, a bold label over each) left half the space empty. "make it fill space better and use better boxes like more like CLBT quotes ... maybe not so cookie cutter."
+- Set a quote the way CLBT does: a dashed rounded box with a light tint, the words in plain type at 13.5 to 15 pt, the key phrase bold in the accent colour, the speaker in italics at the bottom right after a hyphen, a logo or a face at the left. Size the type so the words fill the box, and size the box to the space.
+- Do not make the two boxes twins: give the longer quote the wider box and give each side its own tint (grey for the Street, the pale accent for mgmt).
+- No labels such as "What the Street says" or "What mgmt says": "ppl watching the presentation ought to already know." The logo, the face and the speaker line say who is talking.
+- Highlight the cumulative delta against the Street somewhere in the key debate (red on pale yellow in the table, and its own frame and number on the slide that shows the whole table).
+- Every delta cell in a row takes the same font colour. Check the row after the numbers change: a cell that was a dash may now hold a number in the old colour.
+
 **Slides were too empty.**
 - "there is almost nothing on the slides it's just like too weak and there isn't enough stuff on them." Fill the page with evidence: more quotes, a clear explanation of the method, the data work shown off. "you did data scrapes, showcase them in a nice way like CLBT, SPHR and BLBD did ... be creative."
 - Explain methodology the way SPHR does ("just copy the way that SPHR does it").
