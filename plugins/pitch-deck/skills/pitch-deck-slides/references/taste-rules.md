@@ -489,6 +489,41 @@ Four fresh reviewers read six slides (key debate, three thesis slides, earnings 
 - **An earnings-outlook slide proves "a beat will not matter" with what beats did to the out-year estimate and the stock over the year** (three beats: next year's estimate up 6%, the year after flat, the stock up 3%), and with our number set beside "consensus plus its usual beat". An average next-day move hides one large day; show the range, not the mean.
 - **Per-slide rebuilds do not disturb reviewers** if the merged deck they read is rendered to separate files.
 
+## After the remade thesis section (29 Nov 2026, late; newest, wins over anything older) [user]
+
+He called the remade section "a terrible job" in both look and argument, and said the business and industry overview slides had been better. These are his words. Where they differ from the section below (written the same evening), these win.
+
+**Tables come from the model**
+- **Every table and every piece of back-of-the-envelope math on a slide is built in the Excel model first, then put on the deck.** "THESE TABLES NEED TO BE PULLED FROM EXCEL. MAKE THEM FEED FROM SHIT IN THE MODEL... DO NOT MAKE UR OWN LITTLE FAKE ASS TABLE." "everything that's a table or like a back of the envelope math thing NEED TO BE IN THE MODEL. just make new tabs. i don't care. be messy." "make SIDE BUILDS." A table that exists only in a build script is a failure, even if its numbers are read from the model.
+- **Tables are for numbers.** No commentary column, no "What moves it", no "Argued in", no sentence in a cell. "YOU DON'T WRITE NOVELS IN EXCEL CELLS."
+- **Commentary sits beside the table, the way APPF does it:** a dotted box round the cells that matter, a number in a circle, and the same number with a line of text to the right of the table.
+- **Copy what APPF's tables do, and what they leave out:** underlined column labels, abbreviations, indents and bold used with care. One unit per table. No odd mixes of row and column labels. A yoy line for every item. Quarters for history, fiscal years for forecasts.
+- **No context line in a header row** ("Revenue is the three lines multiplied"). "STOP ADDING RANDOM CONTEXT AND NOTES EVERYWHERE."
+- **No over-specified labels.** Not "Consensus FY28E revenue, JP Morgan, (assuming 56bps), TUF MODEL, last yoy growth". Abbreviate as APPF does.
+- **Round away tiny differences.** If my number and the Street's differ by a smidgen, show them as the same, "so people aren't tweaking out when viewing the deck".
+
+**Words**
+- **No quippy or tagline headers.** His examples of what not to write: "What Each View Is Worth at YE2028", "The Growth Algorithm, and Where the Street Is on Each Line". No colon-and-tagline block headers ("Prescriptions per Territory: About 50 a Quarter"). "STOP TRYING TO SOUND AURAFUL."
+- **No phrases that imitate buy-side talk** ("the Street needs"). Take wording and syntax from the reference decks.
+- **Clear does not mean short.** "this does not mean be more blippy and short. it literally means the opposite. take the care to explain things in detail without quips and attempts to be annoyingly efficient. just write like a normal person would!"
+- **Do not spam numbers.**
+
+**Look**
+- **Every slide looked the same**, "which is textbook claude": "table spam and random bar chart spam". He wants logos, colour and a different look from slide to slide, as on the overview slides; a mix of APPF, SPHR and BLBD. Not blue and yellow on everything, and not "weird soft claude colors". (This replaces "navy and amber only" from the section below.)
+- **He liked the x-y chart with each ticker placed on it**, which showed the company far from its peers and took gross margin into account. The banned "dot chart" is the line chart with hollow markers, not a scatter of peers.
+- **No loose lines of text floating between elements.** Put text in a box (CLBT's greys, SPHR's blues) or leave it out. More structure, better spacing.
+
+**Argument**
+- **An exhibit must never contradict the pitch.** A chart that put the stock at the peer median "just shows it's fairly valued" in a short pitch.
+- **The slide that introduces the thesis says what I am variant on and what I am not:** where I see downside and why, and where I am at the Street's numbers.
+- **Each support slide explains its alternative data and method**, clearly.
+- **Split a combined measure into its parts and label them** (Support 2.1 and 2.2), not one blended line that confuses.
+- **No valuation slide until he asks for one.**
+
+**Pace**
+- **Ship fast.** "it's better if you get something out that's like 90% chance not gonna change in 45 mins than if you spend 4 hours checking it after. i can make small edits afterward on my own." No rounds of reviewer agents unless he asks.
+- **Ask questions before a redo.**
+
 ## After he saw the first thesis section of his second deck (29 Nov 2026, evening; newest, wins over anything older) [user]
 
 He asked for the six thesis slides to be remade. These are his words and they apply to every deck.

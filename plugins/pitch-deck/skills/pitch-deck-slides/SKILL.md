@@ -44,7 +44,13 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 - Keyboard characters only. "(x)", "(/)", "(+)", "(-)" for operators, as the sample model tables do. Never "×", "÷", "∆", "≈", arrows, en dashes or any symbol a person would not type.
 - "yoy" and "qoq", never "y/y" or "q/q".
 - One presenter: "My" and "I" ("My FY29E revenue", "I think"), never "Our", "We" or the fund's name, unless he says the pitch has a team.
-- Two colours and their tints: the deck's main colour and its one accent. No red and bright-blue scattered through a slide ("super claudey colors").
+- Colour and look vary from slide to slide, with logos, as on his overview slides (a mix of APPF, SPHR and BLBD). Not one pair of colours on every slide, and no "weird soft claude colors".
+- Every table and every back-of-the-envelope build on a slide is built in the Excel model first (new tabs, side builds), then put on the deck. Never a table that exists only in a script.
+- Tables are for numbers: no commentary column, no sentence in a cell. Commentary goes beside the table, APPF's way (dotted box, numbered circle, numbered line of text).
+- No quippy or tagline headers, and no colon-and-tagline block headers. No buy-side-sounding phrases ("the Street needs").
+- Clear does not mean short: explain in full, in a normal person's sentences.
+- No exhibit may contradict the pitch.
+- Ship fast: about 45 minutes for a redo, one look yourself, no rounds of reviewers unless he asks.
 - Every slide tells one story in order, each part following from the one before. No scattered, unrelated pieces.
 - A thesis is never "they miss an out-year by a few percent". It states what the Street expects, what I think, why, and what the stock is worth if I am right.
 
@@ -152,8 +158,15 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 - A chart covered in little text boxes, tags and coloured labels (`user-examples/rejected-chart-with-many-small-boxes.png`).
 - Arial (or any second font) in model tables. Model tables are in the deck's font.
 - Model tables on every corner of a slide. They are for demonstration builds and back-of-the-envelope maths.
+- A table made in a build script instead of pasted from the model.
+- Commentary, "notes" or "argued in" columns in a table; a context line in a header row; labels strung out with commas and qualifiers.
+- Every slide in one skeleton and one pair of colours ("table spam and random bar chart spam").
+- Loose lines of text floating between elements.
+- Hours of checking before he sees anything.
 
-## Quality gates (required; do not skip any)
+## Quality gates
+
+**Pace comes first (his instruction of 29 Nov 2026, late):** a redo should reach him in about 45 minutes. Gates 1 to 6 and 9 still hold. Gate 7 (independent review) is now one look of your own unless he asks for reviewers; he would rather fix small things himself than wait.
 
 These are what made the best slides of the first deck good. A slide is not shown to the user until it has passed every gate. If time is short, show fewer slides, never weaker ones.
 
