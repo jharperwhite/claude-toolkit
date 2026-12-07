@@ -419,6 +419,13 @@ These failures repeated across decks. Check for each one before showing anything
 - **Write every new correction down** in the deck's corrections log, in his terms, with the slide it came from, newest at the bottom, saying what it replaces. Carry general ones into this file. [user]
 - **After each round, list in chat** each placeholder and what it needs, each estimate, anything unchecked, and anything left for him to decide. [user]
 
+## After the first drafts of his third deck (7 Dec 2026; newest, wins over anything older) [user]
+
+He sent two screenshots from the drafts as "something you should stop doing (i keep seeing it across the deck ...)", and said that "generally things are looking good".
+
+- **No big-number callouts.** The screenshots: a large navy "15 of 15" with a small line of explanation beside it ("quarters in which [the company] beat its cRPO guide, by 1.6 pts on average. I model a beat of 0.75 pts."), and a dark band of large white figures with small labels ("$112.61 Price Target (YE2027) | +33% Upside | 3.1x R/R (average of Base and Bull upside over Bear downside)"). No figure is set larger than the sentence it belongs to: no stat strips, stat boxes, white tags with a big coloured number, rows of large numbers with a label under each, or dark number bands. The number goes in an ordinary sentence at body size (bold the phrase if it matters), in a model table, or in a chart as a data label. The price target, upside and R/R sit in the cases table and one plain sentence. (My reading of "use it very liberally": the drafts used the device on almost every slide; treat it as banned unless he asks for one. This tightens the older note on tags and number boxes.)
+- **No vague sentences that try to sound impressive.** "really try to avoid claude's writing style u keep doing these setnecenes that are vague but try to sound auraful but end up just sounding corny really watch out for those the example decks never do them." Every sentence names a specific thing and says something a reader could check: who, which number, which quarter, what follows. Cut a sentence that sums up a mood, announces significance or ends on a neat turn of phrase ("the renewal itself is the pricing event"; "growth that the Street and the price leave out"). Test: if the sentence could sit unchanged on a slide about another company, replace it with the fact. The sample decks are flat, specific and a little dry; write like them.
+
 ## Added from his final notes on the sample decks (28 Nov 2026)
 
 These are the newest rules and win over anything older in this file.
