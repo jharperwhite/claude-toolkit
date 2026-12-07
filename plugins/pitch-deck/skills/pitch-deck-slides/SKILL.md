@@ -18,6 +18,7 @@ In this skill (read them; they are the user's taste):
 - `references/measurements.md`: type sizes, colours and words per slide measured from the samples.
 - `references/build-notes.md`: python-pptx, rendering and data lessons.
 - `references/llm-tics.md`: his table of LLM tics, with his examples. **Check every line of slide text against it before showing a slide.**
+- `references/ai-writing-tropes.md`: a longer list of AI writing tropes he sent on 7 Dec 2026 with "avoid these". **Read it with the tics table and check every line, header and label against both.** Headers built on What, Where, Why, Who or How, counted headers ("The Three Questions") and "The first... The second..." prose are in it.
 - `references/user-examples/`: a slide he rebuilt himself (the best evidence of a finished slide) and graphics he rejected.
 - `references/gold-examples/`: `final/` holds 30 slides from his finished first deck (his own edits of Claude's drafts, the best evidence of his taste); `claude-drafts/` holds Claude's earlier versions. `gold-examples.md` says what each final slide does and, most important, **what he changed from Claude's drafts and the lessons from those edits**. Read that section before building. Learn the method, never copy a device.
 - `references/review-prompts.md`: ready-made prompts for the design reviewer, the fact-checker and the section contradiction read.
