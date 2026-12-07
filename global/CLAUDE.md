@@ -22,7 +22,15 @@ This file lives in my `claude-toolkit` repo and is loaded into every Claude Code
 - For every number: what it measures, the period, what it compares to, why it matters.
 - Separate facts, management claims and opinions; say who said what and when.
 - Introduce tables with a sentence on what to take from them.
-- Finance shorthand is my voice in slides and labels (~, $1mm, $1bn, $10k, mgmt, y/y, HSD, LDD, 27E).
+- Finance shorthand is my voice in slides and labels (~, $1mm, $1bn, $10k, mgmt, yoy, qoq, HSD, LDD, 27E).
+
+## Labels, models and slides
+
+- `yoy` and `qoq`, never `y/y` or `q/q`.
+- No spaces around a forward slash: `Revenue/Employee`, `Net Debt Issued/(Repaid)`, never `A / B`.
+- No explanatory parentheticals in labels: `(+) Acquired cRPO`, not `(+) Acquired cRPO (Moveworks, Veza, Armis)`. The reasoning goes in notes. Operator prefixes (`(+)`, `(+/-)`) and `Upside/(Downside)` are fine.
+- Title Case line labels, and consistent spacing: related rows sit together, no stray blank rows inside a block.
+- Match the format of the sheets already there instead of inventing a look. In a model every tab, side builds included, has the same frame: header rows, the case cell (blank on a side build), frozen panes, the same period columns.
 
 ## Privacy and safety
 
