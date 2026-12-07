@@ -189,6 +189,7 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 - A header bar over every block; small text in tinted boxes; slides that are all rectangles.
 - A good quote buried at small size inside a takeaway box.
 - Phrases such as "comes in at", "the Street needs", "takes $Xmm off", "what the price pays for".
+- A deck that is a reskin of his previous deck: the same skeleton slide for slide with new content. Each slide gets its own structure.
 - Big-number callouts: a large coloured figure with a small line of explanation beside it, a strip of stat tags, a dark band of large figures with small labels. No figure is set larger than its sentence.
 - Vague sentences that try to sound impressive ("auraful", corny). Every sentence names a specific thing a reader could check; the sample decks never write the other kind.
 
