@@ -194,7 +194,8 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 - A bold question or phrase heading a plain paragraph (the bold quip in another form).
 - Thin vertical rules or leader lines beside a table or its notes; rows of logo-plus-sentence drawn as a list.
 - Chart category labels that carry figures or run to three lines; dark marker bars laid over columns.
-- Slides that are black text and hairlines on white; model tables with no colour, header band, boxes or commentary box.
+- Slides that are black text and hairlines on white. Model tables in any format but APPF's (navy header band, underlined column labels, black body text, indents, italics, boxed bold total, no fills): no pale blue or yellow fills, no blue input font.
+- A source in parentheses anywhere in the body of a slide ("(IDC)", "(mgmt)", "(UBS)").
 - A deck that is a reskin of his previous deck: the same skeleton slide for slide with new content. Each slide gets its own structure.
 - Big-number callouts: a large coloured figure with a small line of explanation beside it, a strip of stat tags, a dark band of large figures with small labels. No figure is set larger than its sentence.
 - Vague sentences that try to sound impressive ("auraful", corny). Every sentence names a specific thing a reader could check; the sample decks never write the other kind.
