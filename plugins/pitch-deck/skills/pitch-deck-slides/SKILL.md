@@ -61,6 +61,10 @@ Everything the skill needs ships inside it: the three sample decks, his notes PD
 - Red is FF0000. Text a little larger than feels necessary.
 - A quote is set large as a quotation, with its speaker, next to what it supports.
 - Every slide tells one story in order, each part following from the one before. No scattered, unrelated pieces.
+- A thesis argument is structural and logical: what the Street underwrites, two or three structural problems with it, my own cut of the numbers, and the figure the Street implies shown to be implausible (APPF, `references/samples/APPF_short_vF.pdf` pages 6 to 10). Never "the guide is right", "management says so" or "past trends continue".
+- Subtitles never try to sound clever: one ordinary sentence, at most one figure, no paired clauses, no punchline.
+- Table row labels are terse model shorthand ("% px uplift"), and a paragraph that does no work is deleted.
+- No small rounded pill labels. "I take variance here." once per deck. The three variant supports are listed on the executive summary and the conclusion only.
 - A thesis is never "they miss an out-year by a few percent". It states what the Street expects, what I think, why, and what the stock is worth if I am right.
 
 ## Start of every session

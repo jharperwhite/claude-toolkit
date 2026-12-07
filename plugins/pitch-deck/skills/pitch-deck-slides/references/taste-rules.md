@@ -419,6 +419,38 @@ These failures repeated across decks. Check for each one before showing anything
 - **Write every new correction down** in the deck's corrections log, in his terms, with the slide it came from, newest at the bottom, saying what it replaces. Carry general ones into this file. [user]
 - **After each round, list in chat** each placeholder and what it needs, each estimate, anything unchecked, and anything left for him to decide. [user]
 
+## After the reworked third deck (7 Dec 2026, night; newest, wins over anything older) [user]
+
+He read the round-3 deck and sent nine notes and one "really big issue". The big issue comes first because it is about the pitch and not the slides.
+
+**Thesis arguments must be structural and logical (the really big issue)**
+- "right now the thesis arguments seem pretty fucking stupid. like they are just 'yeah the guide is right' and 'management says so' or like 'past trends indicate future results'." An argument fails if its main support is a management forecast or target, a record of beating guidance, a broker's opinion, a precedent assumed to repeat, or "the stock is cheap".
+- What he wants: "extremely clearly logically thought out structural reasons the biz should be priced ahead of current expectations", "real legitimate variance and ways to think about the biz that feel impossible to deny but are very clearly variant to ER", "they all need to be APPF quality arguments".
+- The standard is `references/samples/APPF_short_vF.pdf` (pages 6 to 10 and 16). Each APPF thesis says what the Street is underwriting, names two or three structural problems with that view, proves each with the analyst's own cut of the numbers (scenario cuts of reported data, the sell-side's run-rate math redone, a unit P&L), and shows the figure the Street's estimate implies to be implausible ("Sell-Side Implied Units / New Customer"). The three theses split the business with no overlap.
+- Asked whether new arguments may use fresh web data, he answered: "the args should be able to be made from superior logic, not web scrapes, avoid doing weird scrapes, be logically more superior about structural future things with the biz." So: logic and arithmetic on reported facts first. No scrape as the backbone of an argument.
+- Process he chose: research, have sceptics attack the arguments, then show him a one-page outline (claim, what the Street assumes, the logic, the data) and wait for his go before building slides. He let the thesis, the model drivers and the target change ("Replace anything").
+- A test before any thesis slide is built: would a sceptical finance professor accept each premise as a reported fact, a definition or arithmetic, and does the conclusion follow? If the honest answer to "why is the Street wrong" is "management said so", the argument is not ready.
+
+**Writing**
+- **Subtitles that try to sound clever.** `rejected-subtitle-trying-to-sound-clever-1.png` to `-3.png`: "My growth is above the Street's in every year, and by FY28E it shows up in EPS", "Growth has slowed for a year, and the share price assumes it keeps slowing", "The 4Q26 results on 27 Jan 2027 are the first test". "i am going to fucking kill you. stop writing like this. please. i'm fucking begging you. stop trying to sound auraful." What is wrong with them: a neat pair of clauses joined by "and", a dramatic closing phrase ("the first test", "shows up in"), figures packed in. Asked what he wants instead: "do whatever is best and creative - i don't like it if there's like 2349023 numbers in the subtitle or it tries to sound tuff". APPF's subtitles are the model: one ordinary sentence that says what the Street assumes or what the slide argues ("Bulls are underwriting a successful large client acquisition shift in their top-line assumptions"). At most one figure, no rhythm, no punchline.
+- **Table row labels are terse.** `rejected-wordy-table-row-labels.png` ("Share of Subscriptions Renewing a Year", "(x) Share of Renewals That Move to an AI Tier", "(x) Price Uplift on the Bill"). "stop being so gay and verbose across the entire deck ... you can just say '% share of renewals' then '% share moving to AI tiers' then '% pxing uplift' ... don't write like u have a stick up ur ass and need to write a novel per cell of excel table. (applies to whole deck)". Model shorthand is right in a table: "% of base renewing", "% moving to AI tiers", "% px uplift". And no title in the header band when the table needs none ("just remove the 'Renewal Repricing Math' thing it's unnecessary").
+- **Delete text that does no work.** `rejected-filler-paragraph-under-chart.png` (a three-line paragraph under a chart restating what the chart shows). "really assess in the entire deck if a random fucking paragraph of random ass bullshit text is actually useful or not. delete it if it's not dude." Before a paragraph stays, ask what the reader loses without it. If nothing, it goes.
+
+**Repetition**
+- **"I take variance here." once.** It "was spammed to high heaven its corny as fuck". He chose: once in the whole deck, on the Key Debate table beside the row where my number leaves the Street's.
+- **The three Variant Supports are listed twice, not four times.** "the three bottom things that are all like 'variant support 1, 2, 3' w/ explanations is in there like 4 times... a little more MECE". He chose: executive summary and conclusion, as APPF does (page 2 and the thesis recap on page 16). The thesis and key-debate slides carry something else.
+- **Company investor-deck crops: under five in the whole deck.** "pulling images from the NOW investor decks is done too many times." Build the chart or table myself, or use a product screenshot or a logo.
+
+**Shapes**
+- **No small rounded pill labels.** `rejected-small-rounded-pill-label.png` (a navy pill reading "2022 Sell-Off"). "the weird small rectangles with rounded corners." Labels are plain bold text, the master's header element, or (sparingly) a square-cornered filled block as APPF uses for "Q1 '24" and "Scenario #1".
+
+**Appendix**
+- "make the appendix slides less sweaty and more messy and random and just like thrown on there. literally remove some stuff make em more like CLBT maybe." Same number of slides, far less on each: one or two exhibits, a few words, looser placement, no commentary box on every slide.
+- "remove all subtitles on appendix slides."
+
+**Risks slide**
+- "go back to a risks and mitigants slide more similar to KMTS" (the earlier deck's layout), not the four-pill matrix.
+
 ## After he read the finished third deck (7 Dec 2026, later; newest, wins over anything older) [user]
 
 "alright yeah this deck needs some work." Eleven points with eight screenshots (`user-examples/`, names below). His test for the whole deck: "a finance professor who just smoked a joint and doesn't have their glasses all the way on should be able to look at the deck and get the arguments. that clear and simple and personable."
