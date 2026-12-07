@@ -23,3 +23,7 @@ He sent this table on 29 Nov 2026 (`user-examples/llm-tics-table.png`) and said 
 - **Numbers packed into sentences.** Numbers live in the table or chart. Words carry the logic that links them. Say "lower" or "higher" when the figure is beside it.
 - **Hedging words for "roughly"**: write "~$200mm", not "about $200mm" or "around $200mm".
 - **Commas as glue in labels**: "Revenue (Street)", not "Revenue, Street".
+- **Number-spam sentences** (7 Dec 2026): "98% of contracts renewed in 3Q26, and 680 customers pay over $5mm a year, up 23% yoy." Facts strung together with figures, explaining nothing. Write what it means in plain words and leave the figures to the table: "Almost every customer that could have left last quarter stayed, and the largest customers are still buying more."
+- **Analyst-shorthand openers** (7 Dec 2026): "Against the Street's ...", "On a ... base", "The Street models X. I model Y." Say it the way a person would explain it aloud.
+- **Bold head, plain body** (7 Dec 2026): a bold question or phrase with a plain paragraph under or after it. Same tic as the bold quip. "stop doing that forever."
+- **Semicolons and choppy fragments** anywhere on a slide.
