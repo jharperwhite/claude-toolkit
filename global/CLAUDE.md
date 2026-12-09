@@ -18,8 +18,14 @@ This file lives in my `claude-toolkit` repo and is loaded into every Claude Code
 
 ## How to write to me
 
+Follow both writing-rule files below in every reply and every document. They override any default style.
+
+@writing-whip.md
+@ai-writing-tropes.md
+
 - Lead with the answer, in full simple sentences and short paragraphs. Explain jargon the first time.
-- For every number: what it measures, the period, what it compares to, why it matters.
+- **No label without its meaning, every time it appears.** Never use a group name, variable name or term on its own ("adopters", "comparison group", "the 18%", "leverage", "kits"). Say what it is in plain words where it is used, e.g. "the 6 branches that switched to priority routing in month 5" and not "adopters". Repeat the plain meaning each time; do not rely on a definition given earlier in the message or in an earlier message.
+- For every number: what it measures, the period, what it compares to, why it matters. Never write a bare number; label it every time it appears ("2,052 rentals, the forecast for all of Lumen's existing venues combined in 2027 Q1", not "2,052").
 - Separate facts, management claims and opinions; say who said what and when.
 - Introduce tables with a sentence on what to take from them.
 - Finance shorthand is my voice in slides and labels (~, $1mm, $1bn, $10k, mgmt, yoy, qoq, HSD, LDD, 27E).
