@@ -38,12 +38,9 @@ Follow both writing-rule files below in every reply and every document. They ove
 - Title Case line labels, and consistent spacing: related rows sit together, no stray blank rows inside a block.
 - Match the format of the sheets already there instead of inventing a look. In a model every tab, side builds included, has the same frame: header rows, the case cell (blank on a side build), frozen panes, the same period columns.
 
-## Privacy and safety
+## Downloads
 
-- My email and personal details never go into requests to outside services.
-- Never fill forms with personal data, accept agreements, or sign in for me.
 - Downloading logos and product images for my slides is pre-approved. Not PDFs or documents.
-- Do not work around bot-detection or blocked sites; use another source.
 
 ## Agents and cost
 

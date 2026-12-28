@@ -6,7 +6,7 @@ My Claude Code toolkit: the skills, rules and scripts that should work the same 
 
 | Path | What it is |
 |---|---|
-| `global/CLAUDE.md` | My working rules for every Claude session (writing style, privacy, and the rule that Claude saves toolkit changes to GitHub) |
+| `global/CLAUDE.md` | My working rules for every Claude session (writing style, and the rule that Claude saves toolkit changes to GitHub) |
 | `plugins/pitch-deck/skills/pitch-deck-slides/` | The pitch-deck slide skill: my taste rules, notes on the CLBT, SPHR and BLBD sample decks, the sample PDFs, a deck-profile template |
 | `.../pitch-deck-slides/kit/` | `deck_kit.py` (python-pptx slide helpers, any deck) and `render.py` (slides to PNG and merging, Windows or Mac) |
 | `setup.ps1`, `setup.sh` | One-time setup on a new Windows or Mac computer |
