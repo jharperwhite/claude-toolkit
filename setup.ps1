@@ -21,9 +21,13 @@ Get-ChildItem -Directory (Join-Path $repo "plugins\*\skills\*") | ForEach-Object
 
 # load the global rules in every session through an import line in ~/.claude/CLAUDE.md
 $global = Join-Path $claude "CLAUDE.md"
-$line = "@" + (Join-Path $repo "global\CLAUDE.md")
-if (-not (Test-Path $global)) { Set-Content -Path $global -Value $line -Encoding utf8 }
-elseif (-not (Select-String -Path $global -SimpleMatch $line -Quiet)) { Add-Content -Path $global -Value "`n$line" -Encoding utf8 }
+# (forward slashes, and "\ " for a space: Claude Code stops reading an import path at a plain backslash)
+$old = "@" + (Join-Path $repo "global\CLAUDE.md")
+$line = $old.Replace("\", "/").Replace(" ", "\ ")
+$text = ""
+if (Test-Path $global) { $text = [IO.File]::ReadAllText($global).Replace($old, $line) }
+if (-not $text.Contains($line)) { $text = ($text.TrimEnd() + "`n`n$line`n").TrimStart() }
+[IO.File]::WriteAllText($global, $text)
 "Global rules imported in $global"
 
 # Python packages for the slide kit
