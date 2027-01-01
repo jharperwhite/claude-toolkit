@@ -39,16 +39,25 @@ Follow both writing-rule files below in every reply and every document. They ove
 
 - `yoy` and `qoq`, never `y/y` or `q/q`.
 - No spaces around a forward slash: `Revenue/Employee`, `Net Debt Issued/(Repaid)`, never `A / B`.
-- No explanatory parentheticals in labels: `(+) Acquired cRPO`, not `(+) Acquired cRPO (Moveworks, Veza, Armis)`. The reasoning goes in notes. Operator prefixes (`(+)`, `(+/-)`) and `Upside/(Downside)` are fine.
+- No explanatory parentheticals in labels: `(+) Acquired cRPO`, not `(+) Acquired cRPO (Moveworks, Veza, Armis)`. The reasoning goes in the reply, not the model. Operator prefixes (`(+)`, `(+/-)`) and `Upside/(Downside)` are fine.
 - Title Case line labels, and consistent spacing: related rows sit together, no stray blank rows inside a block.
 - Model colors: numeric hardcodes in blue, straight pulls from another sheet in green, anything calculated by a formula in black. Assumption cells I would flex also get the standard light yellow fill. The date and period header rows stay black.
 - Model labels: write out "Revenue" and the statement lines ("Cost of Revenue", "Operating Income", "Purchases of Short-Term Investments"), and keep the everyday short forms (R&D, S&M, G&A, SBC, D&A, EPS, FCF, ARR, NNARR, cRPO, Memo:, Check). "ST inv. bought" is too short and a full sentence is too long. Indent component rows under their total, leave a blank row between blocks, and put a border on totals.
 - No possessives in a model ("our", "us", "my"), except on a variance tab against consensus. I work alone, so it is "my" and "I", never "our" or "we", there and in write-ups.
 - No line directly under a section heading, above its first row.
 - Never show a 53rd-week or ex-week row. Adjust growth for the days in the period inside the normal % yoy line.
-- The drivers tab holds only the case inputs and KPIs I would flex. Minor inputs live on the row they drive.
+- NEVER put notes in a model in any form: no side notes, no italic helper lines, no footnotes, no "Source:" lines, no cell comments, no legends. Labels and numbers only. Anything that needs explaining goes in the chat reply or the write-up.
+- Every input that can move the share price lives on the drivers page, minor ones included (tax rate, capex, D&A, shares, debt), and every other tab pulls from it. The price target is visible on that page, so changing a number there shows what it does to the price.
+- Each driver gets the same five cases and an Active row (Disaster, Bear, Base, Bull, Blowout), as in my Spotify model.
+- Side builds are scratch work and sensitizing. They do not feed the main assumptions; they compare themselves with the driver.
+- Model incrementally wherever possible: % yoy, 2-year stack, $ yoy, % qoq, $ qoq for every segment, margins as a change in bps, balances as BoP, adds, EoP.
+- Treat segments alike: the same rows for each, and never bold one segment and not another.
+- Normal row heights and single-line column headers with ordinary names. No wrapped or stacked headers.
+- 7.5-height spacer rows above and below the case cell on every tab.
+- No ##### anywhere: check every column is wide enough before handing a model over.
+- The tearsheet looks past the next twelve months (two and four years out) and is placed to the right of the main columns. Drop an IRR row if it only repeats the % upside/(downside).
 - Nothing in a model that has no use: no pasted case tables, no random comps, no headings that read like a sentence ("What they traded at on the way down").
-- The DCF tab is called Valuation: a 5 to 10 year projection, then a terminal value by perpetual growth or exit multiple, sensitivities on it, the share of value that comes from the terminal value, and a tearsheet at the bottom (cases by multiple, EBITDA, price and % for today and for the target year, with a blended price target).
+- The DCF tab is called Valuation: a 5 to 10 year projection, then a terminal value by perpetual growth or exit multiple, sensitivities on it, the share of value that comes from the terminal value, and a tearsheet to the right (cases by multiple, EBITDA, price and % for each target year, with a blended price target).
 - Match the format of the sheets already there instead of inventing a look. In a model every tab, side builds included, has the same frame: header rows, the case cell (blank on a side build), frozen panes, the same period columns.
 
 ## Downloads
